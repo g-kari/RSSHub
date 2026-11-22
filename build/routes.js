@@ -2184,45 +2184,6 @@ export default {
     "url": "www.codefather.cn",
     "description": "编程导航是一个编程学习交流社区，由程序员鱼皮创建，提供学习路线、项目教程、求职攻略、技术交流等内容。"
   },
-  "cohere": {
-    "routes": {
-      "/blog": {
-        "path": "/blog",
-        "name": "Blog",
-        "url": "cohere.com/blog",
-        "maintainers": [
-          "Loongphy"
-        ],
-        "example": "/cohere/blog",
-        "description": "Cohere is a platform for building AI applications.",
-        "categories": [
-          "blog"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "cohere.com"
-            ]
-          }
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/cohere/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Cohere",
-    "url": "cohere.com",
-    "lang": "en"
-  },
   "cowlevel": {
     "routes": {
       "/element/:id": {
@@ -3278,6 +3239,47 @@ export default {
     ],
     "lang": "en"
   },
+  "hashnode": {
+    "routes": {
+      "/blog/:username": {
+        "path": "/blog/:username",
+        "categories": [
+          "blog"
+        ],
+        "example": "/hashnode/blog/philnash",
+        "parameters": {
+          "username": "Hashnode 用户名，或 hashnode.dev 前面的博客子域名"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hashnode.dev/"
+            ]
+          }
+        ],
+        "name": "用户博客",
+        "maintainers": [
+          "hnrainll"
+        ],
+        "url": "hashnode.dev/",
+        "description": "用户名与博客子域名相同或账号只关联一个博客时，可以直接使用用户名。账号关联多个博客且子域名不匹配时，请使用所需博客的 Hashnode 子域名。",
+        "location": "blog.tsx",
+        "module": () => import('@/routes/hashnode/blog.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Hashnode",
+    "url": "hashnode.dev",
+    "lang": "en"
+  },
   "home-assistant": {
     "routes": {
       "/hacs/repositories": {
@@ -3882,77 +3884,6 @@ export default {
     "apiRoutes": {},
     "name": "LikeShop",
     "url": "likeshop.me",
-    "lang": "en"
-  },
-  "link3": {
-    "routes": {
-      "/events": {
-        "path": "/events",
-        "name": "Events",
-        "url": "link3.to",
-        "maintainers": [
-          "cxheng315"
-        ],
-        "example": "/link3/events",
-        "categories": [
-          "other"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "link3.to/events"
-            ],
-            "target": "/events"
-          }
-        ],
-        "location": "events.ts",
-        "module": () => import('@/routes/link3/events.ts')
-      },
-      "/profile/:handle": {
-        "path": "/profile/:handle",
-        "name": "Profile",
-        "url": "link3.to",
-        "maintainers": [
-          "cxheng315"
-        ],
-        "example": "/link3/profile/synfutures_defi",
-        "parameters": {
-          "handle": "Profile handle"
-        },
-        "categories": [
-          "other"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "link3.to/:handle"
-            ],
-            "target": "/profile/:handle"
-          }
-        ],
-        "location": "profile.ts",
-        "module": () => import('@/routes/link3/profile.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Link3",
-    "url": "link3.to",
     "lang": "en"
   },
   "lizhi": {
@@ -6056,6 +5987,39 @@ export default {
     "url": "www.abmedia.io",
     "lang": "zh-TW"
   },
+  "abskoop": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/abskoop",
+        "radar": [
+          {
+            "source": [
+              "ahhhhfs.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "存档列表",
+        "maintainers": [
+          "zhenhappy"
+        ],
+        "url": "ahhhhfs.com/",
+        "features": {
+          "nsfw": true
+        },
+        "location": "index.ts",
+        "module": () => import('@/routes/abskoop/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "A 姐分享",
+    "url": "www.ahhhhfs.com",
+    "lang": "zh-TW"
+  },
   "acg17": {
     "routes": {
       "/post/all": {
@@ -6766,45 +6730,6 @@ export default {
     "name": "Bing",
     "url": "cn.bing.com",
     "lang": "zh-CN"
-  },
-  "bitmovin": {
-    "routes": {
-      "/blog": {
-        "path": "/blog",
-        "categories": [
-          "programming"
-        ],
-        "example": "/bitmovin/blog",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "bitmovin.com/blog",
-              "bitmovin.com/"
-            ]
-          }
-        ],
-        "name": "Blog",
-        "maintainers": [
-          "elxy"
-        ],
-        "url": "bitmovin.com/blog",
-        "location": "blog.ts",
-        "module": () => import('@/routes/bitmovin/blog.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Bitmovin",
-    "url": "bitmovin.com",
-    "lang": "en"
   },
   "bnext": {
     "routes": {
@@ -8059,47 +7984,6 @@ export default {
     "url": "hackmd.io",
     "lang": "en"
   },
-  "hashnode": {
-    "routes": {
-      "/blog/:username": {
-        "path": "/blog/:username",
-        "categories": [
-          "blog"
-        ],
-        "example": "/hashnode/blog/inklings",
-        "parameters": {
-          "username": "博主名称，用户头像 URL 中找到"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "hashnode.dev/"
-            ]
-          }
-        ],
-        "name": "用户博客",
-        "maintainers": [
-          "hnrainll"
-        ],
-        "url": "hashnode.dev/",
-        "description": "::: tip\nusername 为博主用户名，而非`xxx.hashnode.dev`中`xxx`所代表的 blog 地址。\n:::",
-        "location": "blog.tsx",
-        "module": () => import('@/routes/hashnode/blog.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "hashnode",
-    "url": "hashnode.dev",
-    "lang": "en"
-  },
   "hn.plus": {
     "routes": {
       "/konek/newest": {
@@ -8422,29 +8306,6 @@ export default {
     "name": "IDOLY PRIDE 偶像荣耀",
     "url": "idolypride.jp",
     "lang": "ja"
-  },
-  "iheima": {
-    "routes": {
-      "/recommend": {
-        "path": "/recommend",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/iheima/recommend",
-        "url": "www.iheima.com",
-        "name": "推荐",
-        "maintainers": [
-          "p3psi-boo"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/iheima/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "i黑马网",
-    "url": "www.iheima.com",
-    "description": "",
-    "lang": "zh-CN"
   },
   "ippa": {
     "routes": {
@@ -9336,6 +9197,41 @@ export default {
     "apiRoutes": {},
     "name": "MacMenuBar",
     "url": "macmenubar.com",
+    "lang": "en"
+  },
+  "manyvids": {
+    "routes": {
+      "/profile/vids/:uid": {
+        "path": "/profile/vids/:uid",
+        "radar": [
+          {
+            "source": [
+              "www.manyvids.com/Profile/:uid/:handle/Store/*",
+              "www.manyvids.com/Profile/:uid/:handle/Store"
+            ]
+          }
+        ],
+        "parameters": {
+          "uid": "User ID, can be found in the URL."
+        },
+        "name": "Creator Videos",
+        "example": "/manyvids/profile/vids/1001213004",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "nsfw": true
+        },
+        "location": "video.tsx",
+        "module": () => import('@/routes/manyvids/video.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "ManyVids",
+    "url": "www.manyvids.com",
+    "categories": [
+      "multimedia"
+    ],
     "lang": "en"
   },
   "metmuseum": {
@@ -10700,6 +10596,160 @@ export default {
     "url": "web.stockedge.com",
     "lang": "en"
   },
+  "thewirehindi": {
+    "routes": {
+      "/category/:category": {
+        "path": "/category/:category",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/thewirehindi/category/bharat",
+        "parameters": {
+          "category": {
+            "description": "Category name",
+            "options": [
+              {
+                "value": "interview",
+                "label": "इंटरव्यू"
+              },
+              {
+                "value": "audio",
+                "label": "ऑडियो"
+              },
+              {
+                "value": "kala-sahitya",
+                "label": "कला-साहित्य"
+              },
+              {
+                "value": "campus",
+                "label": "कैंपस"
+              },
+              {
+                "value": "covid-19",
+                "label": "कोविड-19"
+              },
+              {
+                "value": "jan-ki-baat",
+                "label": "जन की बात"
+              },
+              {
+                "value": "duniya",
+                "label": "दुनिया"
+              },
+              {
+                "value": "north-east",
+                "label": "नॉर्थ ईस्ट"
+              },
+              {
+                "value": "prasangik",
+                "label": "प्रासंगिक"
+              },
+              {
+                "value": "bharat",
+                "label": "भारत"
+              },
+              {
+                "value": "media",
+                "label": "मीडिया"
+              },
+              {
+                "value": "media-bol",
+                "label": "मीडिया बोल"
+              },
+              {
+                "value": "rajneeti",
+                "label": "राजनीति"
+              },
+              {
+                "value": "vichar",
+                "label": "विचार"
+              },
+              {
+                "value": "vigyan",
+                "label": "विज्ञान"
+              },
+              {
+                "value": "vishesh",
+                "label": "विशेष"
+              },
+              {
+                "value": "video",
+                "label": "वीडियो"
+              },
+              {
+                "value": "samaj",
+                "label": "समाज"
+              },
+              {
+                "value": "ham-bhi-bharat",
+                "label": "हम भी भारत"
+              },
+              {
+                "value": "hamare-bare-mein",
+                "label": "हमारे बारे में"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "thewirehindi.com/category/:category"
+            ]
+          }
+        ],
+        "name": "Category",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "thewirehindi.com/",
+        "location": "category.ts",
+        "module": () => import('@/routes/thewirehindi/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/thewirehindi",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "thewirehindi.com/"
+            ]
+          }
+        ],
+        "name": "Latest News",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "thewirehindi.com/",
+        "location": "index.ts",
+        "module": () => import('@/routes/thewirehindi/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "The Wire Hindi",
+    "url": "thewirehindi.com",
+    "lang": "hi"
+  },
   "thwiki": {
     "routes": {
       "/calendar/:before?/:after?": {
@@ -10742,6 +10792,35 @@ export default {
     "name": "THBWiki",
     "url": "thwiki.cc",
     "lang": "zh-CN"
+  },
+  "towardsdatascience": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "categories": [
+          "blog"
+        ],
+        "example": "/towardsdatascience/latest",
+        "radar": [
+          {
+            "source": [
+              "towardsdatascience.com/"
+            ]
+          }
+        ],
+        "name": "Latest articles",
+        "maintainers": [
+          "mintyfrankie"
+        ],
+        "url": "towardsdatascience.com/latest",
+        "location": "latest.ts",
+        "module": () => import('@/routes/towardsdatascience/latest.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Towards Data Science",
+    "url": "towardsdatascience.com",
+    "lang": "en"
   },
   "tqyb": {
     "routes": {
@@ -11654,6 +11733,31 @@ export default {
     "url": "zread.ai",
     "lang": "zh-CN"
   },
+  "zuiyou": {
+    "routes": {
+      "/user/:mid": {
+        "path": "/user/:mid",
+        "name": "用户动态",
+        "categories": [
+          "social-media"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "example": "/zuiyou/user/298793092",
+        "parameters": {
+          "mid": "用户 ID，即最右分享主页链接中 `mid` 参数的值。"
+        },
+        "description": "订阅用户公开分享主页首屏中的动态，包括文字、图片和视频。",
+        "location": "user.tsx",
+        "module": () => import('@/routes/zuiyou/user.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "最右",
+    "url": "www.izuiyou.com",
+    "lang": "zh-CN"
+  },
   "zyw": {
     "routes": {
       "/hot/:site?": {
@@ -11862,6 +11966,45 @@ export default {
     "name": "AI 财经社",
     "url": "www.aicaijing.com",
     "lang": "zh-CN"
+  },
+  "bitmovin": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "programming"
+        ],
+        "example": "/bitmovin/blog",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "bitmovin.com/blog",
+              "bitmovin.com/"
+            ]
+          }
+        ],
+        "name": "Blog",
+        "maintainers": [
+          "elxy"
+        ],
+        "url": "bitmovin.com/blog",
+        "location": "blog.ts",
+        "module": () => import('@/routes/bitmovin/blog.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Bitmovin",
+    "url": "bitmovin.com",
+    "lang": "en"
   },
   "bse": {
     "routes": {
@@ -12338,8 +12481,7 @@ export default {
           "requireConfig": [
             {
               "name": "GELBOORU_API_KEY",
-              "description": "Gelbooru 偶尔会开启 API 认证，需配合 `GELBOORU_USER_ID`，从 `https://gelbooru.com/index.php?page=account&s=options` 获取",
-              "optional": true
+              "description": "Gelbooru 偶尔会开启 API 认证，需配合 `GELBOORU_USER_ID`，从 `https://gelbooru.com/index.php?page=account&s=options` 获取"
             },
             {
               "name": "GELBOORU_USER_ID",
@@ -13061,160 +13203,6 @@ export default {
     "description": "::: tip\nRefer to <https://developers.themoviedb.org/3/getting-started/languages> for the language parameter in the route.\n:::",
     "lang": "en"
   },
-  "thewirehindi": {
-    "routes": {
-      "/category/:category": {
-        "path": "/category/:category",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/thewirehindi/category/bharat",
-        "parameters": {
-          "category": {
-            "description": "Category name",
-            "options": [
-              {
-                "value": "interview",
-                "label": "इंटरव्यू"
-              },
-              {
-                "value": "audio",
-                "label": "ऑडियो"
-              },
-              {
-                "value": "kala-sahitya",
-                "label": "कला-साहित्य"
-              },
-              {
-                "value": "campus",
-                "label": "कैंपस"
-              },
-              {
-                "value": "covid-19",
-                "label": "कोविड-19"
-              },
-              {
-                "value": "jan-ki-baat",
-                "label": "जन की बात"
-              },
-              {
-                "value": "duniya",
-                "label": "दुनिया"
-              },
-              {
-                "value": "north-east",
-                "label": "नॉर्थ ईस्ट"
-              },
-              {
-                "value": "prasangik",
-                "label": "प्रासंगिक"
-              },
-              {
-                "value": "bharat",
-                "label": "भारत"
-              },
-              {
-                "value": "media",
-                "label": "मीडिया"
-              },
-              {
-                "value": "media-bol",
-                "label": "मीडिया बोल"
-              },
-              {
-                "value": "rajneeti",
-                "label": "राजनीति"
-              },
-              {
-                "value": "vichar",
-                "label": "विचार"
-              },
-              {
-                "value": "vigyan",
-                "label": "विज्ञान"
-              },
-              {
-                "value": "vishesh",
-                "label": "विशेष"
-              },
-              {
-                "value": "video",
-                "label": "वीडियो"
-              },
-              {
-                "value": "samaj",
-                "label": "समाज"
-              },
-              {
-                "value": "ham-bhi-bharat",
-                "label": "हम भी भारत"
-              },
-              {
-                "value": "hamare-bare-mein",
-                "label": "हमारे बारे में"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "thewirehindi.com/category/:category"
-            ]
-          }
-        ],
-        "name": "Category",
-        "maintainers": [
-          "Rjnishant530"
-        ],
-        "url": "thewirehindi.com/",
-        "location": "category.ts",
-        "module": () => import('@/routes/thewirehindi/category.ts')
-      },
-      "/": {
-        "path": "/",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/thewirehindi",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "thewirehindi.com/"
-            ]
-          }
-        ],
-        "name": "Latest News",
-        "maintainers": [
-          "Rjnishant530"
-        ],
-        "url": "thewirehindi.com/",
-        "location": "index.ts",
-        "module": () => import('@/routes/thewirehindi/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "The Wire Hindi",
-    "url": "thewirehindi.com",
-    "lang": "hi"
-  },
   "aliresearch": {
     "routes": {
       "/information/:type?": {
@@ -13257,6 +13245,116 @@ export default {
     "name": "阿里研究院",
     "url": "aliresearch.com",
     "lang": "zh-CN"
+  },
+  "arcteryx": {
+    "routes": {
+      "/regear/new-arrivals": {
+        "path": "/regear/new-arrivals",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/arcteryx/regear/new-arrivals",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.resale.arcteryx.com/collections/new-arrivals",
+              "www.resale.arcteryx.com/"
+            ]
+          },
+          {
+            "source": [
+              "regear.arcteryx.com/"
+            ]
+          }
+        ],
+        "name": "Regear New Arrivals",
+        "maintainers": [
+          "IvanWng97"
+        ],
+        "url": "www.resale.arcteryx.com/collections/new-arrivals",
+        "location": "regear-new-arrivals.tsx",
+        "module": () => import('@/routes/arcteryx/regear-new-arrivals.tsx')
+      },
+      "/new-arrivals/:country/:gender": {
+        "path": "/new-arrivals/:country/:gender",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/arcteryx/new-arrivals/us/mens",
+        "parameters": {
+          "country": "country",
+          "gender": "gender"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "arcteryx.com/:country/en/c/:gender/new-arrivals"
+            ]
+          }
+        ],
+        "name": "New Arrivals",
+        "maintainers": [
+          "IvanWng97"
+        ],
+        "description": "Country\n\n| United States | Canada | United Kingdom |\n| ------------- | ------ | -------------- |\n| us            | ca     | gb             |\n\ngender\n\n| male | female |\n| ---- | ------ |\n| mens | womens |\n\n::: tip\nParameter `country` can be found within the url of `Arcteryx` website.\n:::",
+        "location": "new-arrivals.ts",
+        "module": () => import('@/routes/arcteryx/new-arrivals.ts')
+      },
+      "/outlet/:country/:gender": {
+        "path": "/outlet/:country/:gender",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/arcteryx/outlet/us/mens",
+        "parameters": {
+          "country": "country",
+          "gender": "gender"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "outlet.arcteryx.com/:country/en/c/:gender"
+            ]
+          }
+        ],
+        "name": "Outlet",
+        "maintainers": [
+          "IvanWng97"
+        ],
+        "description": "Country\n\n| United States | Canada | United Kingdom |\n| ------------- | ------ | -------------- |\n| us            | ca     | gb             |\n\ngender\n\n| male | female |\n| ---- | ------ |\n| mens | womens |\n\n::: tip\nParameter `country` can be found within the url of `Arcteryx` website.\n:::",
+        "location": "outlet.ts",
+        "module": () => import('@/routes/arcteryx/outlet.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Arcteryx",
+    "url": "arcteryx.com",
+    "lang": "en"
   },
   "artstation": {
     "routes": {
@@ -14750,6 +14848,268 @@ export default {
     "name": "EVERIA.CLUB",
     "url": "everia.club"
   },
+  "fantia": {
+    "routes": {
+      "/search/:type?/:caty?/:period?/:order?/:rating?/:keyword?": {
+        "path": "/search/:type?/:caty?/:period?/:order?/:rating?/:keyword?",
+        "categories": [
+          "picture"
+        ],
+        "view": 2,
+        "example": "/fantia/search/posts/all/daily",
+        "parameters": {
+          "type": {
+            "description": "Type, see the table below, `posts` by default",
+            "options": [
+              {
+                "value": "fanclubs",
+                "label": "クリエイター"
+              },
+              {
+                "value": "posts",
+                "label": "投稿"
+              },
+              {
+                "value": "products",
+                "label": "商品"
+              },
+              {
+                "value": "commissions",
+                "label": "コミッション"
+              }
+            ],
+            "default": "posts"
+          },
+          "caty": {
+            "description": "Category, see the table below, can also be found in search page URL, `すべてのクリエイター` by default",
+            "options": [
+              {
+                "value": "all",
+                "label": "すべてのクリエイター"
+              },
+              {
+                "value": "illust",
+                "label": "イラスト"
+              },
+              {
+                "value": "comic",
+                "label": "漫画"
+              },
+              {
+                "value": "cosplay",
+                "label": "コスプレ"
+              },
+              {
+                "value": "youtuber",
+                "label": "YouTuber・配信者"
+              },
+              {
+                "value": "vtuber",
+                "label": "Vtuber"
+              },
+              {
+                "value": "voice",
+                "label": "音声作品・ASMR"
+              },
+              {
+                "value": "voiceactor",
+                "label": "声優・歌い手"
+              },
+              {
+                "value": "idol",
+                "label": "アイドル"
+              },
+              {
+                "value": "anime",
+                "label": "アニメ・映像・写真"
+              },
+              {
+                "value": "3d",
+                "label": "3D"
+              },
+              {
+                "value": "game",
+                "label": "ゲーム制作"
+              },
+              {
+                "value": "music",
+                "label": "音楽"
+              },
+              {
+                "value": "novel",
+                "label": "小説"
+              },
+              {
+                "value": "doll",
+                "label": "ドール"
+              },
+              {
+                "value": "art",
+                "label": "アート・デザイン"
+              },
+              {
+                "value": "program",
+                "label": "プログラム"
+              },
+              {
+                "value": "handmade",
+                "label": "創作・ハンドメイド"
+              },
+              {
+                "value": "history",
+                "label": "歴史・評論・情報"
+              },
+              {
+                "value": "railroad",
+                "label": "鉄道・旅行・ミリタリー"
+              },
+              {
+                "value": "shop",
+                "label": "ショップ"
+              },
+              {
+                "value": "other",
+                "label": "その他"
+              }
+            ],
+            "default": "all"
+          },
+          "period": {
+            "description": "Ranking period, see the table below, empty by default. Rankings cannot be combined with a keyword or a custom search order.",
+            "options": [
+              {
+                "value": "daily",
+                "label": "デイリー"
+              },
+              {
+                "value": "weekly",
+                "label": "ウィークリー"
+              },
+              {
+                "value": "monthly",
+                "label": "マンスリー"
+              },
+              {
+                "value": "all",
+                "label": "全期間"
+              }
+            ],
+            "default": ""
+          },
+          "order": {
+            "description": "Sorting, see the table below, `更新の新しい順` by default",
+            "options": [
+              {
+                "value": "updater",
+                "label": "更新の新しい順"
+              },
+              {
+                "value": "update_old",
+                "label": "更新の古い順"
+              },
+              {
+                "value": "newer",
+                "label": "投稿の新しい順"
+              },
+              {
+                "value": "create_old",
+                "label": "投稿の古い順"
+              },
+              {
+                "value": "popular",
+                "label": "お気に入り数順"
+              }
+            ],
+            "default": "updater"
+          },
+          "rating": {
+            "description": "Rating, see the table below, `すべて` by default",
+            "options": [
+              {
+                "value": "all",
+                "label": "すべて"
+              },
+              {
+                "value": "general",
+                "label": "一般のみ"
+              },
+              {
+                "value": "adult",
+                "label": "R18 のみ"
+              }
+            ],
+            "default": "all"
+          },
+          "keyword": "Keyword, empty by default"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANTIA_COOKIE",
+              "optional": true,
+              "description": "The `cookie` after login can be obtained by viewing the request header in the console, If not filled in will cause some posts that require login to read to get exceptions"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "name": "Search",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "Type\n\n| クリエイター | 投稿  | 商品     | コミッション |\n| ------------ | ----- | -------- | ------------ |\n| fanclubs     | posts | products | commissions  |\n\nCategory\n\n| 分类                   | 分类名     |\n| ---------------------- | ---------- |\n| イラスト               | illust     |\n| 漫画                   | comic      |\n| コスプレ               | cosplay    |\n| YouTuber・配信者       | youtuber   |\n| Vtuber                 | vtuber     |\n| 音声作品・ASMR         | voice      |\n| 声優・歌い手           | voiceactor |\n| アイドル               | idol       |\n| アニメ・映像・写真     | anime      |\n| 3D                     | 3d         |\n| ゲーム制作             | game       |\n| 音楽                   | music      |\n| 小説                   | novel      |\n| ドール                 | doll       |\n| アート・デザイン       | art        |\n| プログラム             | program    |\n| 創作・ハンドメイド     | handmade   |\n| 歴史・評論・情報       | history    |\n| 鉄道・旅行・ミリタリー | railroad   |\n| ショップ               | shop       |\n| その他                 | other      |\n\nRanking period\n\n| デイリー | ウィークリー | マンスリー | 全期間 |\n| -------- | ------------ | ---------- | ------ |\n| daily    | weekly       | monthly    | all    |\n\nSorting\n\n| 更新の新しい順 | 更新の古い順 | 投稿の新しい順 | 投稿の古い順 | お気に入り数順 |\n| -------------- | ------------ | -------------- | ------------ | -------------- |\n| updater        | update\\_old  | newer          | create\\_old  | popular        |\n\nRating\n\n| すべて | 一般のみ | R18 のみ |\n| ------ | -------- | -------- |\n| all    | general  | adult    |",
+        "location": "search.ts",
+        "module": () => import('@/routes/fantia/search.ts')
+      },
+      "/user/:id": {
+        "path": "/user/:id",
+        "categories": [
+          "picture"
+        ],
+        "view": 2,
+        "example": "/fantia/user/3498",
+        "parameters": {
+          "id": "User id, can be found in user profile URL"
+        },
+        "features": {
+          "requireConfig": [
+            {
+              "name": "FANTIA_COOKIE",
+              "optional": true,
+              "description": "The `cookie` after login can be obtained by viewing the request header in the console, If not filled in will cause some posts that require login to read to get exceptions"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "nsfw": true
+        },
+        "radar": [
+          {
+            "source": [
+              "fantia.jp/fanclubs/:id"
+            ]
+          }
+        ],
+        "name": "User Posts",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "location": "user.ts",
+        "module": () => import('@/routes/fantia/user.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Fantia",
+    "url": "fantia.jp",
+    "lang": "ja"
+  },
   "fediverse": {
     "routes": {
       "/timeline/:account": {
@@ -15869,6 +16229,99 @@ export default {
     "url": "ixigua.com",
     "lang": "zh-CN"
   },
+  "javtrailers": {
+    "routes": {
+      "/casts/:cast": {
+        "path": "/casts/:cast",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/javtrailers/casts/hibiki-otsuki",
+        "parameters": {
+          "cast": "Cast name, can be found in the URL of the cast page"
+        },
+        "radar": [
+          {
+            "source": [
+              "javtrailers.com/casts/:cast"
+            ],
+            "target": "/casts/:cast"
+          }
+        ],
+        "name": "Casts",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "javtrailers.com/casts",
+        "features": {
+          "nsfw": true,
+          "requirePuppeteer": false
+        },
+        "location": "casts.ts",
+        "module": () => import('@/routes/javtrailers/casts.ts')
+      },
+      "/categories/:category": {
+        "path": "/categories/:category",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/javtrailers/categories/hi-def",
+        "parameters": {
+          "category": "Category name, can be found in the URL of the category page"
+        },
+        "radar": [
+          {
+            "source": [
+              "javtrailers.com/categories/:category"
+            ]
+          }
+        ],
+        "name": "Categories",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "url": "javtrailers.com/categories",
+        "features": {
+          "nsfw": true,
+          "requirePuppeteer": false
+        },
+        "location": "categories.ts",
+        "module": () => import('@/routes/javtrailers/categories.ts')
+      },
+      "/studios/:studio": {
+        "path": "/studios/:studio",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/javtrailers/studios/s1-no-1-style",
+        "parameters": {
+          "studio": "Studio name, can be found in the URL of the studio page"
+        },
+        "radar": [
+          {
+            "source": [
+              "javtrailers.com/studios/:studio"
+            ],
+            "target": "/studios/:studio"
+          }
+        ],
+        "name": "Studios",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "features": {
+          "nsfw": true,
+          "requirePuppeteer": false
+        },
+        "location": "studios.ts",
+        "module": () => import('@/routes/javtrailers/studios.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "JavTrailers",
+    "url": "javtrailers.com",
+    "lang": "ja"
+  },
   "jin10": {
     "routes": {
       "/category/:id": {
@@ -15946,7 +16399,7 @@ export default {
           "finance"
         ],
         "view": 0,
-        "example": "/jin10/topic/396",
+        "example": "/jin10/topic/397",
         "parameters": {
           "id": "N"
         },
@@ -16659,6 +17112,19 @@ export default {
         "maintainers": [
           "kt286"
         ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "EMAIL_CONFIG_*",
+              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
         "location": "imap.ts",
         "module": () => import('@/routes/mail/imap.ts')
       },
@@ -16681,6 +17147,19 @@ export default {
         "maintainers": [
           "kt286"
         ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "EMAIL_CONFIG_*",
+              "description": "IMAP account settings, see [Route-specific Configurations](https://docs.rsshub.app/deploy/config#route-specific-configurations)"
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
         "location": "imap.ts",
         "module": () => import('@/routes/mail/imap.ts')
       }
@@ -16738,41 +17217,6 @@ export default {
     "apiRoutes": {},
     "name": "Manus",
     "url": "manus.im",
-    "lang": "en"
-  },
-  "manyvids": {
-    "routes": {
-      "/profile/vids/:uid": {
-        "path": "/profile/vids/:uid",
-        "radar": [
-          {
-            "source": [
-              "www.manyvids.com/Profile/:uid/:handle/Store/*",
-              "www.manyvids.com/Profile/:uid/:handle/Store"
-            ]
-          }
-        ],
-        "parameters": {
-          "uid": "User ID, can be found in the URL."
-        },
-        "name": "Creator Videos",
-        "example": "/manyvids/profile/vids/1001213004",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "nsfw": true
-        },
-        "location": "video.tsx",
-        "module": () => import('@/routes/manyvids/video.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "ManyVids",
-    "url": "www.manyvids.com",
-    "categories": [
-      "multimedia"
-    ],
     "lang": "en"
   },
   "marginnote": {
@@ -17095,6 +17539,59 @@ export default {
     "name": "南华期货",
     "url": "mall.nanhua.net",
     "lang": "zh-CN"
+  },
+  "newmuseum": {
+    "routes": {
+      "/exhibitions/:state?": {
+        "path": "/exhibitions/:state?",
+        "categories": [
+          "travel"
+        ],
+        "example": "/newmuseum/exhibitions",
+        "parameters": {
+          "state": {
+            "description": "Exhibition status from the exhibition overview",
+            "default": "current",
+            "options": [
+              {
+                "value": "current",
+                "label": "Current exhibitions and long-term commissions"
+              },
+              {
+                "value": "upcoming",
+                "label": "Upcoming exhibitions"
+              },
+              {
+                "value": "past",
+                "label": "Past exhibitions"
+              },
+              {
+                "value": "online",
+                "label": "Online exhibitions"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Exhibitions",
+        "maintainers": [
+          "chazeon"
+        ],
+        "location": "exhibitions.ts",
+        "module": () => import('@/routes/newmuseum/exhibitions.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "New Museum",
+    "url": "www.newmuseum.org",
+    "lang": "en"
   },
   "odaily": {
     "routes": {
@@ -20982,6 +21479,167 @@ export default {
     "url": "discord.com",
     "lang": "en"
   },
+  "douyin": {
+    "routes": {
+      "/hashtag/:cid/:routeParams?": {
+        "path": "/hashtag/:cid/:routeParams?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/douyin/hashtag/1592824105719812",
+        "parameters": {
+          "cid": "标签 ID，可在标签页面 URL 中找到",
+          "routeParams": "额外参数，query string 格式，请参阅上面的表格"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "douyin.com/hashtag/:cid"
+            ],
+            "target": "/hashtag/:cid"
+          }
+        ],
+        "name": "标签",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "hashtag.ts",
+        "module": () => import('@/routes/douyin/hashtag.ts')
+      },
+      "/live/:rid/:showTime?": {
+        "path": "/live/:rid/:showTime?",
+        "categories": [
+          "live"
+        ],
+        "example": "/douyin/live/685317364746",
+        "parameters": {
+          "rid": "直播间 id, 可在主播直播间页 URL 中找到",
+          "showTime": "是否在标题后添加本场首次检测时间，0/1/true/false，默认 false。"
+        },
+        "description": "优先读取公开页面中的直播状态，必要时使用 Playwright 读取页面或直播间接口。showTime 开启时，标题后显示 RSSHub 本场首次检测时间（UTC+8），并非源站实际开播时刻，也不会作为 pubDate。时间按本场真实 room ID 缓存 30 天，重复读取不会延长有效期。内存缓存重启或清除缓存会重置记录，建议使用 Redis 保持记录稳定。",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "live.douyin.com/:rid"
+            ]
+          }
+        ],
+        "name": "直播间开播",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "location": "live.ts",
+        "module": () => import('@/routes/douyin/live.ts')
+      },
+      "/user/:uid/:routeParams?": {
+        "path": "/user/:uid/:routeParams?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/douyin/user/MS4wLjABAAAARcAHmmF9mAG3JEixq_CdP72APhBlGlLVbN-1eBcPqao",
+        "parameters": {
+          "uid": "uid，可在用户页面 URL 中找到",
+          "routeParams": "额外参数，query string 格式，请参阅上面的表格"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "douyin.com/user/:uid"
+            ],
+            "target": "/user/:uid"
+          }
+        ],
+        "name": "博主",
+        "maintainers": [
+          "Max-Tortoise",
+          "Rongronggg9"
+        ],
+        "location": "user.ts",
+        "module": () => import('@/routes/douyin/user.ts')
+      },
+      "/collection": {
+        "path": "/collection",
+        "name": "收藏的视频",
+        "example": "/douyin/collection",
+        "categories": [
+          "social-media"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "requireConfig": [
+            {
+              "name": "DOUYIN_COOKIE",
+              "description": "对应允许用于订阅的本人账号。"
+            }
+          ]
+        },
+        "description": "订阅 DOUYIN\\_COOKIE 对应账号收藏的视频首屏。收藏夹、音乐、合集和短剧不在此路由范围内。发布时间为视频原始发布时间，收藏时间没有公开提供。",
+        "location": "collection.ts",
+        "module": () => import('@/routes/douyin/collection.ts')
+      },
+      "/likes/:uid": {
+        "path": "/likes/:uid",
+        "name": "喜欢的视频",
+        "example": "/douyin/likes/self",
+        "categories": [
+          "social-media"
+        ],
+        "maintainers": [
+          "DIYgod"
+        ],
+        "parameters": {
+          "uid": "用户页面 URL 中的 sec_user_id，或者 self 表示 DOUYIN_COOKIE 对应的登录账号。"
+        },
+        "features": {
+          "requirePuppeteer": true,
+          "antiCrawler": true,
+          "requireConfig": [
+            {
+              "name": "DOUYIN_COOKIE",
+              "optional": true,
+              "description": "订阅自己的喜欢列表时必须配置；其他用户的列表须对当前账号公开。"
+            }
+          ]
+        },
+        "description": "只读取喜欢列表的首屏。设为私密的列表仅对应账号能够访问。发布时间为视频原始发布时间，点赞时间没有公开提供。",
+        "location": "likes.ts",
+        "module": () => import('@/routes/douyin/likes.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "抖音直播",
+    "url": "douyin.com",
+    "description": "::: warning\n反爬严格，需要启用 Playwright。抖音的视频 CDN 会验证 Referer，意味着许多阅读器都无法直接播放内嵌视频，以下是一些变通解决方案：\n\n1. 启用内嵌视频 (`embed=1`), 参考 [通用参数 -> 多媒体处理](/parameter#多媒体处理) 配置 `multimedia_hotlink_template` **或** `wrap_multimedia_in_iframe`。\n2. 关闭内嵌视频 (`embed=0`)，手动点击 `视频直链` 超链接，一般情况下均可成功播放视频。若仍然出现 HTTP 403，请复制 URL 以后到浏览器打开。\n3. 点击原文链接打开抖音网页版的视频详情页播放视频。\n\n:::\n\n额外参数\n\n| 键      | 含义             | 值                     | 默认值  |\n| ------- | ---------------- | ---------------------- | ------- |\n| `embed` | 是否启用内嵌视频 | `0`/`1`/`true`/`false` | `false` |",
+    "lang": "zh-CN"
+  },
   "facebook": {
     "routes": {
       "/group/:id": {
@@ -21641,6 +22299,182 @@ export default {
       "other"
     ],
     "lang": "en"
+  },
+  "hk01": {
+    "routes": {
+      "/channel/:id?": {
+        "path": "/channel/:id?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/channel/391",
+        "parameters": {
+          "id": "子栏目 id, 可在 URL 中找到"
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/channel/:id",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "子栏目",
+        "maintainers": [
+          "hoilc",
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "location": "channel.ts",
+        "module": () => import('@/routes/hk01/channel.ts')
+      },
+      "/hot": {
+        "path": "/hot",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/hot",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/hot",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "热门",
+        "maintainers": [
+          "hoilc",
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "url": "hk01.com/hot",
+        "location": "hot.ts",
+        "module": () => import('@/routes/hk01/hot.ts')
+      },
+      "/issue/:id?": {
+        "path": "/issue/:id?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/issue/649",
+        "parameters": {
+          "id": "专题 id, 可在 URL 中找到"
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/issue/:id",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "专题",
+        "maintainers": [
+          "hoilc",
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "location": "issue.ts",
+        "module": () => import('@/routes/hk01/issue.ts')
+      },
+      "/latest": {
+        "path": "/latest",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/latest",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/latest",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "即時",
+        "maintainers": [
+          "5upernova-heng"
+        ],
+        "url": "hk01.com/latest",
+        "location": "latest.ts",
+        "module": () => import('@/routes/hk01/latest.ts')
+      },
+      "/tag/:id?": {
+        "path": "/tag/:id?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/tag/2787",
+        "parameters": {
+          "id": "标签 id, 可在 URL 中找到"
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/tag/:id",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "标签",
+        "maintainers": [
+          "hoilc",
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "location": "tag.ts",
+        "module": () => import('@/routes/hk01/tag.ts')
+      },
+      "/zone/:id?": {
+        "path": "/zone/:id?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/hk01/zone/11",
+        "parameters": {
+          "id": "栏目 id, 可在 URL 中找到"
+        },
+        "radar": [
+          {
+            "source": [
+              "hk01.com/zone/:id",
+              "hk01.com/"
+            ]
+          }
+        ],
+        "name": "栏目",
+        "maintainers": [
+          "hoilc",
+          "Fatpandac",
+          "nczitzk"
+        ],
+        "location": "zone.ts",
+        "module": () => import('@/routes/hk01/zone.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "香港 01",
+    "url": "hk01.com",
+    "lang": "zh-HK"
   },
   "kuaidi100": {
     "routes": {
@@ -23957,6 +24791,189 @@ export default {
     "categories": [
       "forecast"
     ],
+    "lang": "zh-CN"
+  },
+  "showstart": {
+    "routes": {
+      "/artist/:id": {
+        "path": "/artist/:id",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/showstart/artist/301783",
+        "parameters": {
+          "id": "音乐人 ID"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.showstart.com/artist/:id"
+            ]
+          }
+        ],
+        "name": "按音乐人 - 演出更新",
+        "maintainers": [
+          "lchtao26"
+        ],
+        "description": "::: tip\n音乐人 ID 查询: `/showstart/search/artist/:keyword`，如: [https://rsshub.app/showstart/search/artist/ 周杰伦](https://rsshub.app/showstart/search/artist/周杰伦)\n:::",
+        "location": "artist.ts",
+        "module": () => import('@/routes/showstart/artist.ts')
+      },
+      "/brand/:id": {
+        "path": "/brand/:id",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/showstart/brand/34707",
+        "parameters": {
+          "id": "厂牌 ID"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.showstart.com/host/:id"
+            ]
+          }
+        ],
+        "name": "按厂牌 - 演出更新",
+        "maintainers": [
+          "lchtao26"
+        ],
+        "description": "::: tip\n厂牌 ID 查询: `/showstart/search/brand/:keyword`，如: [https://rsshub.app/showstart/search/brand/ 声场](https://rsshub.app/showstart/search/brand/声场)\n:::",
+        "location": "brand.ts",
+        "module": () => import('@/routes/showstart/brand.ts')
+      },
+      "/event/:cityCode/:showStyle?": {
+        "path": "/event/:cityCode/:showStyle?",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/showstart/event/571/3",
+        "parameters": {
+          "cityCode": "演出城市 (编号)",
+          "showStyle": "演出风格 (编号)"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "按城市 - 演出更新",
+        "maintainers": [
+          "lchtao26"
+        ],
+        "description": "::: tip\n\n- 演出城市 `cityCode` 查询: `/showstart/search/city/:keyword`, 如: [https://rsshub.app/showstart/search/city/ 杭州](https://rsshub.app/showstart/search/city/杭州)\n\n- 演出风格 `showStyle` 查询: `/showstart/search/style/:keyword`，如: [https://rsshub.app/showstart/search/style/ 摇滚](https://rsshub.app/showstart/search/style/摇滚)\n\n:::",
+        "location": "event.ts",
+        "module": () => import('@/routes/showstart/event.ts')
+      },
+      "/search/:type/:keyword?": {
+        "path": "/search/:type/:keyword?",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/showstart/search/live",
+        "parameters": {
+          "keyword": "搜索关键词",
+          "type": {
+            "description": "类别",
+            "options": [
+              {
+                "value": "event",
+                "label": "演出"
+              },
+              {
+                "value": "artist",
+                "label": "音乐人"
+              },
+              {
+                "value": "site",
+                "label": "场地"
+              },
+              {
+                "value": "brand",
+                "label": "厂牌"
+              },
+              {
+                "value": "city",
+                "label": "城市"
+              },
+              {
+                "value": "style",
+                "label": "风格"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "演出搜索",
+        "maintainers": [
+          "lchtao26"
+        ],
+        "location": "search.ts",
+        "module": () => import('@/routes/showstart/search.ts')
+      },
+      "/site/:siteId": {
+        "path": "/site/:siteId",
+        "categories": [
+          "shopping"
+        ],
+        "example": "/showstart/site/3583",
+        "parameters": {
+          "siteId": "演出场地 (编号)"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.showstart.com/venue/:siteId"
+            ]
+          }
+        ],
+        "name": "按场地 - 演出更新",
+        "maintainers": [
+          "lchtao26"
+        ],
+        "description": "::: tip\n\n- 演出场地 ID 查询: `/showstart/search/site/:keyword`, 如: [https://rsshub.app/showstart/search/site/ 酒球会](https://rsshub.app/showstart/search/site/酒球会)\n\n:::",
+        "location": "site.ts",
+        "module": () => import('@/routes/showstart/site.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "秀动网",
+    "url": "www.showstart.com",
     "lang": "zh-CN"
   },
   "skeb": {
@@ -27475,32 +28492,6 @@ export default {
     "description": "",
     "lang": "zh-CN"
   },
-  "4ksj": {
-    "routes": {
-      "/:id?": {
-        "path": "/:id?",
-        "name": "分类",
-        "url": "4ksj.com",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "example": "/4ksj/4k-uhd-1",
-        "parameters": {
-          "id": "分类 id，默认为最新4K电影"
-        },
-        "description": "::: tip\n若订阅 [最新 4K 电影](https://www.4ksj.com/4k-uhd-1.html)，网址为 `https://www.4ksj.com/4k-uhd-1.html`。截取 `https://www.4ksj.com/` 到末尾 `.html` 的部分 `4k-uhd-1` 作为参数，此时路由为 [`/4ksj/4k-uhd-1`](https://rsshub.app/4ksj/4k-uhd-1)。\n\n若订阅子分类 [Dolby Vision 动作 4K 电影](https://www.4ksj.com/4k-uhd-s7-display-3-dytypes-1-1.html)，网址为 `https://www.4ksj.com/4k-uhd-s7-display-3-dytypes-1-1.html`。截取 `https://www.4ksj.com/forum-` 到末尾 `.html` 的部分 `4kdianying-s7-dianyingbiaozhun-3-dytypes-9-1` 作为参数，此时路由为 [`/4ksj/4k-uhd-s7-display-3-dytypes-1-1`](https://rsshub.app/4ksj/4k-uhd-s7-display-3-dytypes-1-1)。\n:::",
-        "categories": [
-          "multimedia"
-        ],
-        "location": "forum.tsx",
-        "module": () => import('@/routes/4ksj/forum.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "4k 世界",
-    "url": "4ksj.com",
-    "lang": "zh-CN"
-  },
   "50forum": {
     "routes": {
       "/": {
@@ -28786,64 +29777,6 @@ export default {
     "ja": {
       "name": "ABC店舗"
     }
-  },
-  "abskoop": {
-    "routes": {
-      "/nsfw": {
-        "path": "/nsfw",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/abskoop/nsfw",
-        "radar": [
-          {
-            "source": [
-              "ahhhhfs.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "存档列表 - NSFW",
-        "maintainers": [
-          "zhenhappy"
-        ],
-        "url": "ahhhhfs.com/",
-        "features": {
-          "nsfw": true
-        },
-        "location": "nsfw.ts",
-        "module": () => import('@/routes/abskoop/nsfw.ts')
-      },
-      "/": {
-        "path": "/",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/abskoop",
-        "radar": [
-          {
-            "source": [
-              "ahhhhfs.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "存档列表",
-        "maintainers": [
-          "zhenhappy"
-        ],
-        "url": "ahhhhfs.com/",
-        "features": {
-          "nsfw": true
-        },
-        "location": "index.ts",
-        "module": () => import('@/routes/abskoop/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "A 姐分享",
-    "url": "www.ahhhhfs.com",
-    "lang": "zh-TW"
   },
   "academia": {
     "routes": {
@@ -37123,44 +38056,6 @@ export default {
     "url": "bcg.com",
     "lang": "en"
   },
-  "bdys": {
-    "routes": {
-      "/:caty?/:type?/:area?/:year?/:order?": {
-        "path": "/:caty?/:type?/:area?/:year?/:order?",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/bdys",
-        "parameters": {
-          "caty": "影视类型，见下表，默认为 `all` 即不限",
-          "type": "资源分类，见下表，默认为 `all` 即不限",
-          "area": "制片地区，见下表，默认为 `all` 即不限",
-          "year": "上映时间，此处填写年份不小于2000，默认为 `all` 即不限",
-          "order": "影视排序，见下表，默认为更新时间"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "首页",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "#### 资源分类\n\n| 不限 | 电影 | 电视剧 |\n| ---- | ---- | ------ |\n| all  | 0    | 1      |\n\n#### 影视类型\n\n| 不限 | 动作    | 爱情   | 喜剧 | 科幻   | 恐怖   |\n| ---- | ------- | ------ | ---- | ------ | ------ |\n| all  | dongzuo | aiqing | xiju | kehuan | kongbu |\n\n| 战争      | 武侠  | 魔幻   | 剧情   | 动画    | 惊悚     |\n| --------- | ----- | ------ | ------ | ------- | -------- |\n| zhanzheng | wuxia | mohuan | juqing | donghua | jingsong |\n\n| 3D | 灾难   | 悬疑   | 警匪    | 文艺  | 青春     |\n| -- | ------ | ------ | ------- | ----- | -------- |\n| 3D | zainan | xuanyi | jingfei | wenyi | qingchun |\n\n| 冒险    | 犯罪   | 纪录 | 古装     | 奇幻   | 国语  |\n| ------- | ------ | ---- | -------- | ------ | ----- |\n| maoxian | fanzui | jilu | guzhuang | qihuan | guoyu |\n\n| 综艺   | 历史  | 运动    | 原创压制   |\n| ------ | ----- | ------- | ---------- |\n| zongyi | lishi | yundong | yuanchuang |\n\n| 美剧  | 韩剧  | 国产电视剧 | 日剧 | 英剧   | 德剧 |\n| ----- | ----- | ---------- | ---- | ------ | ---- |\n| meiju | hanju | guoju      | riju | yingju | deju |\n\n| 俄剧 | 巴剧 | 加剧  | 西剧    | 意大利剧 | 泰剧  |\n| ---- | ---- | ----- | ------- | -------- | ----- |\n| eju  | baju | jiaju | spanish | yidaliju | taiju |\n\n| 港台剧    | 法剧 | 澳剧 |\n| --------- | ---- | ---- |\n| gangtaiju | faju | aoju |\n\n#### 制片地区\n\n| 大陆 | 中国香港 | 中国台湾 |\n| ---- | -------- | -------- |\n\n| 美国 | 英国 | 日本 | 韩国 | 法国 |\n| ---- | ---- | ---- | ---- | ---- |\n\n| 印度 | 德国 | 西班牙 | 意大利 | 澳大利亚 |\n| ---- | ---- | ------ | ------ | -------- |\n\n| 比利时 | 瑞典 | 荷兰 | 丹麦 | 加拿大 | 俄罗斯 |\n| ------ | ---- | ---- | ---- | ------ | ------ |\n\n#### 影视排序\n\n| 更新时间 | 豆瓣评分 |\n| -------- | -------- |\n| 0        | 1        |",
-        "location": "index.tsx",
-        "module": () => import('@/routes/bdys/index.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "哔嘀影视",
-    "url": "52bdys.com",
-    "description": "::: tip\n哔嘀影视有多个备用域名，路由默认使用域名 `https://bdys01.com`。若该域名无法访问，可以通过在路由最后加上 `?domain=<域名>` 指定路由访问的域名。如指定备用域名为 `https://bde4.icu`，则在所有哔嘀影视路由最后加上 `?domain=bde4.icu` 即可，此时路由为 [`/bdys?domain=bde4.icu`](https://rsshub.app/bdys?domain=bde4.icu)\n:::",
-    "lang": "zh-CN"
-  },
   "beijingprice": {
     "routes": {
       "/:category{.+}?": {
@@ -39137,47 +40032,6 @@ export default {
     "name": "BT影视",
     "url": "www.btbtla.com",
     "description": "BT 影视的页面内容，最近更新列表，视频种子列表。"
-  },
-  "btzj": {
-    "routes": {
-      "/:category?": {
-        "path": "/:category?",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/btzj",
-        "parameters": {
-          "category": "分类，可在对应分类页 URL 中找到，默认为首页"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "btbtt20.com/"
-            ]
-          }
-        ],
-        "name": "分类",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "btbtt20.com/",
-        "description": "::: tip\n分类页中域名末尾到 `.htm` 前的字段即为对应分类，如 [电影](https://www.btbtt20.com/forum-index-fid-951.htm) `https://www.btbtt20.com/forum-index-fid-951.htm` 中域名末尾到 `.htm` 前的字段为 `forum-index-fid-951`，所以路由应为 [`/btzj/forum-index-fid-951`](https://rsshub.app/btzj/forum-index-fid-951)\n\n部分分类页，如 [电影](https://www.btbtt20.com/forum-index-fid-951.htm)、[剧集](https://www.btbtt20.com/forum-index-fid-950.htm) 等，提供了更复杂的分类筛选。你可以将选项选中后，获得结果分类页 URL 中分类参数，构成路由。如选中分类 [高清电影 - 年份：2021 - 地区：欧美](https://www.btbtt20.com/forum-index-fid-1183-typeid1-0-typeid2-738-typeid3-10086-typeid4-0.htm) `https://www.btbtt20.com/forum-index-fid-1183-typeid1-0-typeid2-738-typeid3-10086-typeid4-0.htm` 中域名末尾到 `.htm` 前的字段为 `forum-index-fid-1183-typeid1-0-typeid2-738-typeid3-10086-typeid4-0`，所以路由应为 [`/btzj/forum-index-fid-1183-typeid1-0-typeid2-738-typeid3-10086-typeid4-0`](https://rsshub.app/btzj/forum-index-fid-1183-typeid1-0-typeid2-738-typeid3-10086-typeid4-0)\n:::\n\n基础分类如下：\n\n| 交流                | 电影                | 剧集                | 高清电影             |\n| ------------------- | ------------------- | ------------------- | -------------------- |\n| forum-index-fid-975 | forum-index-fid-951 | forum-index-fid-950 | forum-index-fid-1183 |\n\n| 音乐                | 动漫                | 游戏                | 综艺                 |\n| ------------------- | ------------------- | ------------------- | -------------------- |\n| forum-index-fid-953 | forum-index-fid-981 | forum-index-fid-955 | forum-index-fid-1106 |\n\n| 图书                 | 美图                | 站务              | 科技                |\n| -------------------- | ------------------- | ----------------- | ------------------- |\n| forum-index-fid-1151 | forum-index-fid-957 | forum-index-fid-2 | forum-index-fid-952 |\n\n| 求助                 | 音轨字幕             |\n| -------------------- | -------------------- |\n| forum-index-fid-1187 | forum-index-fid-1191 |\n\n::: tip\nBT 之家的域名会变更，本路由以 `https://www.btbtt20.com` 为默认域名，若该域名无法访问，可以通过在路由后方加上 `?domain=<域名>` 指定路由访问的域名。如指定域名为 `https://www.btbtt15.com`，则在 `/btzj` 后加上 `?domain=btbtt15.com` 即可，此时路由为 [`/btzj?domain=btbtt15.com`](https://rsshub.app/btzj?domain=btbtt15.com)\n\n如果加入了分类参数，直接在分类参数后加入 `?domain=<域名>` 即可。如指定分类 [剧集](https://www.btbtt20.com/forum-index-fid-950.htm) `https://www.btbtt20.com/forum-index-fid-950.htm` 并指定域名为 `https://www.btbtt15.com`，即在 `/btzj/forum-index-fid-950` 后加上 `?domain=btbtt15.com`，此时路由为 [`/btzj/forum-index-fid-950?domain=btbtt15.com`](https://rsshub.app/btzj/forum-index-fid-950?domain=btbtt15.com)\n\n目前，你可以选择的域名有 `btbtt10-20.com` 共 10 个，或 `88btbbt.com`，该站也提供了专用网址查询工具。详见 [此贴](https://www.btbtt20.com/thread-index-fid-2-tid-4550191.htm)\n:::",
-        "location": "index.tsx",
-        "module": () => import('@/routes/btzj/index.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "BT 之家",
-    "url": "btbtt20.com",
-    "lang": "zh-CN"
   },
   "buaa": {
     "routes": {
@@ -42700,45 +43554,6 @@ export default {
     "apiRoutes": {},
     "name": "华中师范大学",
     "url": "www.ccnu.edu.cn",
-    "lang": "zh-CN"
-  },
-  "ccreports": {
-    "routes": {
-      "/article": {
-        "path": "/article",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/ccreports/article",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.ccreports.com.cn/"
-            ]
-          }
-        ],
-        "name": "要闻",
-        "maintainers": [
-          "EsuRt",
-          "Fatpandac"
-        ],
-        "url": "www.ccreports.com.cn/",
-        "location": "index.ts",
-        "module": () => import('@/routes/ccreports/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "消费者报道",
-    "url": "www.ccreports.com.cn",
     "lang": "zh-CN"
   },
   "cczu": {
@@ -48115,6 +48930,60 @@ export default {
     },
     "apiRoutes": {}
   },
+  "cohere": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "name": "Blog",
+        "url": "cohere.com/blog",
+        "maintainers": [
+          "Loongphy",
+          "ljh12138164"
+        ],
+        "example": "/cohere/blog",
+        "parameters": {},
+        "description": "Full-text articles from the Cohere Blog (merging both official CMS sources), including key takeaways, formulas, FAQs, code blocks, tables, and embedded media. Fetches 20 entries by default; use the common `limit` query parameter (1-100) to adjust.",
+        "zh": {
+          "name": "博客",
+          "parameters": {},
+          "description": "合并读取 Cohere 官方博客双 CMS 接口获取英文全文，包含要点总结、公式、FAQ 问答、代码块、表格与内嵌媒体。默认获取 20 篇，可通过通用 `limit` 参数（1-100）调整条数。"
+        },
+        "categories": [
+          "blog"
+        ],
+        "view": 0,
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "cohere.com/blog",
+              "cohere.com/blog/:slug"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/cohere/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Cohere",
+    "url": "cohere.com",
+    "lang": "en",
+    "description": "Enterprise AI platform building frontier foundation models, retrieval systems, and agentic workspaces.",
+    "zh": {
+      "name": "Cohere",
+      "description": "Cohere 是专注于企业级大语言模型、检索系统与智能体工作区的 AI 平台。"
+    }
+  },
   "cointelegraph": {
     "routes": {
       "/": {
@@ -52338,6 +53207,32 @@ export default {
         "location": "knowledge.tsx",
         "module": () => import('@/routes/dedao/knowledge.tsx')
       },
+      "/user/:id/:type?": {
+        "path": "/user/:id/:type?",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/dedao/user/VkA5OqLX4RyGxmZRNBMlwBrDaJQ9og",
+        "parameters": {
+          "id": "用户 id，可在对应用户主页 URL 中找到",
+          "type": "类型，见下表，默认为`0`，即动态"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "用户主页",
+        "maintainers": [
+          "nczitzk"
+        ],
+        "description": "| 动态 | 书评 | 视频 |\n| ---- | ---- | ---- |\n| 0    | 7    | 12   |",
+        "location": "user.tsx",
+        "module": () => import('@/routes/dedao/user.tsx')
+      },
       "/articles/:id?": {
         "path": "/articles/:id?",
         "categories": [
@@ -52420,32 +53315,6 @@ export default {
         "url": "igetget.com/",
         "location": "list.ts",
         "module": () => import('@/routes/dedao/list.ts')
-      },
-      "/user/:id/:type?": {
-        "path": "/user/:id/:type?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/dedao/user/VkA5OqLX4RyGxmZRNBMlwBrDaJQ9og",
-        "parameters": {
-          "id": "用户 id，可在对应用户主页 URL 中找到",
-          "type": "类型，见下表，默认为`0`，即动态"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "用户主页",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "| 动态 | 书评 | 视频 |\n| ---- | ---- | ---- |\n| 0    | 7    | 12   |",
-        "location": "user.tsx",
-        "module": () => import('@/routes/dedao/user.tsx')
       }
     },
     "apiRoutes": {},
@@ -55088,167 +55957,6 @@ export default {
     "url": "dorohedoro.net",
     "lang": "ja"
   },
-  "douyin": {
-    "routes": {
-      "/hashtag/:cid/:routeParams?": {
-        "path": "/hashtag/:cid/:routeParams?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/douyin/hashtag/1592824105719812",
-        "parameters": {
-          "cid": "标签 ID，可在标签页面 URL 中找到",
-          "routeParams": "额外参数，query string 格式，请参阅上面的表格"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "douyin.com/hashtag/:cid"
-            ],
-            "target": "/hashtag/:cid"
-          }
-        ],
-        "name": "标签",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "hashtag.ts",
-        "module": () => import('@/routes/douyin/hashtag.ts')
-      },
-      "/user/:uid/:routeParams?": {
-        "path": "/user/:uid/:routeParams?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/douyin/user/MS4wLjABAAAARcAHmmF9mAG3JEixq_CdP72APhBlGlLVbN-1eBcPqao",
-        "parameters": {
-          "uid": "uid，可在用户页面 URL 中找到",
-          "routeParams": "额外参数，query string 格式，请参阅上面的表格"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "douyin.com/user/:uid"
-            ],
-            "target": "/user/:uid"
-          }
-        ],
-        "name": "博主",
-        "maintainers": [
-          "Max-Tortoise",
-          "Rongronggg9"
-        ],
-        "location": "user.ts",
-        "module": () => import('@/routes/douyin/user.ts')
-      },
-      "/collection": {
-        "path": "/collection",
-        "name": "收藏的视频",
-        "example": "/douyin/collection",
-        "categories": [
-          "social-media"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "requireConfig": [
-            {
-              "name": "DOUYIN_COOKIE",
-              "description": "对应允许用于订阅的本人账号。"
-            }
-          ]
-        },
-        "description": "订阅 DOUYIN\\_COOKIE 对应账号收藏的视频首屏。收藏夹、音乐、合集和短剧不在此路由范围内。发布时间为视频原始发布时间，收藏时间没有公开提供。",
-        "location": "collection.ts",
-        "module": () => import('@/routes/douyin/collection.ts')
-      },
-      "/likes/:uid": {
-        "path": "/likes/:uid",
-        "name": "喜欢的视频",
-        "example": "/douyin/likes/self",
-        "categories": [
-          "social-media"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "parameters": {
-          "uid": "用户页面 URL 中的 sec_user_id，或者 self 表示 DOUYIN_COOKIE 对应的登录账号。"
-        },
-        "features": {
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "requireConfig": [
-            {
-              "name": "DOUYIN_COOKIE",
-              "optional": true,
-              "description": "订阅自己的喜欢列表时必须配置；其他用户的列表须对当前账号公开。"
-            }
-          ]
-        },
-        "description": "只读取喜欢列表的首屏。设为私密的列表仅对应账号能够访问。发布时间为视频原始发布时间，点赞时间没有公开提供。",
-        "location": "likes.ts",
-        "module": () => import('@/routes/douyin/likes.ts')
-      },
-      "/live/:rid/:showTime?": {
-        "path": "/live/:rid/:showTime?",
-        "categories": [
-          "live"
-        ],
-        "example": "/douyin/live/685317364746",
-        "parameters": {
-          "rid": "直播间 id, 可在主播直播间页 URL 中找到",
-          "showTime": "是否在标题后添加本场首次检测时间，0/1/true/false，默认 false。"
-        },
-        "description": "优先读取公开页面中的直播状态，必要时使用 Playwright 读取页面或直播间接口。showTime 开启时，标题后显示 RSSHub 本场首次检测时间（UTC+8），并非源站实际开播时刻，也不会作为 pubDate。时间按本场真实 room ID 缓存 30 天，重复读取不会延长有效期。内存缓存重启或清除缓存会重置记录，建议使用 Redis 保持记录稳定。",
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "live.douyin.com/:rid"
-            ]
-          }
-        ],
-        "name": "直播间开播",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "location": "live.ts",
-        "module": () => import('@/routes/douyin/live.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "抖音直播",
-    "url": "douyin.com",
-    "description": "::: warning\n反爬严格，需要启用 Playwright。抖音的视频 CDN 会验证 Referer，意味着许多阅读器都无法直接播放内嵌视频，以下是一些变通解决方案：\n\n1. 启用内嵌视频 (`embed=1`), 参考 [通用参数 -> 多媒体处理](/parameter#多媒体处理) 配置 `multimedia_hotlink_template` **或** `wrap_multimedia_in_iframe`。\n2. 关闭内嵌视频 (`embed=0`)，手动点击 `视频直链` 超链接，一般情况下均可成功播放视频。若仍然出现 HTTP 403，请复制 URL 以后到浏览器打开。\n3. 点击原文链接打开抖音网页版的视频详情页播放视频。\n\n:::\n\n额外参数\n\n| 键      | 含义             | 值                     | 默认值  |\n| ------- | ---------------- | ---------------------- | ------- |\n| `embed` | 是否启用内嵌视频 | `0`/`1`/`true`/`false` | `false` |",
-    "lang": "zh-CN"
-  },
   "dpm": {
     "routes": {
       "/exhibitions/:type?": {
@@ -56169,40 +56877,6 @@ export default {
   },
   "eastday": {
     "routes": {
-      "/24/:category?": {
-        "path": "/24/:category?",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/eastday/24",
-        "parameters": {
-          "category": "分类，见下表，默认为社会"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "mini.eastday.com/"
-            ],
-            "target": "/24"
-          }
-        ],
-        "name": "24 小时热闻",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "mini.eastday.com/",
-        "description": "| 推荐 | 社会 | 娱乐 | 国际 | 军事 |\n| ---- | ---- | ---- | ---- | ---- |\n\n| 养生 | 汽车 | 体育 | 财经 | 游戏 |\n| ---- | ---- | ---- | ---- | ---- |\n\n| 科技 | 国内 | 宠物 | 情感 | 人文 | 教育 |\n| ---- | ---- | ---- | ---- | ---- | ---- |",
-        "location": "24.ts",
-        "module": () => import('@/routes/eastday/24.ts')
-      },
       "/portrait": {
         "path": "/portrait",
         "categories": [
@@ -58727,268 +59401,6 @@ export default {
     ],
     "lang": "zh-CN"
   },
-  "fantia": {
-    "routes": {
-      "/search/:type?/:caty?/:period?/:order?/:rating?/:keyword?": {
-        "path": "/search/:type?/:caty?/:period?/:order?/:rating?/:keyword?",
-        "categories": [
-          "picture"
-        ],
-        "view": 2,
-        "example": "/fantia/search/posts/all/daily",
-        "parameters": {
-          "type": {
-            "description": "Type, see the table below, `posts` by default",
-            "options": [
-              {
-                "value": "fanclubs",
-                "label": "クリエイター"
-              },
-              {
-                "value": "posts",
-                "label": "投稿"
-              },
-              {
-                "value": "products",
-                "label": "商品"
-              },
-              {
-                "value": "commissions",
-                "label": "コミッション"
-              }
-            ],
-            "default": "posts"
-          },
-          "caty": {
-            "description": "Category, see the table below, can also be found in search page URL, `すべてのクリエイター` by default",
-            "options": [
-              {
-                "value": "all",
-                "label": "すべてのクリエイター"
-              },
-              {
-                "value": "illust",
-                "label": "イラスト"
-              },
-              {
-                "value": "comic",
-                "label": "漫画"
-              },
-              {
-                "value": "cosplay",
-                "label": "コスプレ"
-              },
-              {
-                "value": "youtuber",
-                "label": "YouTuber・配信者"
-              },
-              {
-                "value": "vtuber",
-                "label": "Vtuber"
-              },
-              {
-                "value": "voice",
-                "label": "音声作品・ASMR"
-              },
-              {
-                "value": "voiceactor",
-                "label": "声優・歌い手"
-              },
-              {
-                "value": "idol",
-                "label": "アイドル"
-              },
-              {
-                "value": "anime",
-                "label": "アニメ・映像・写真"
-              },
-              {
-                "value": "3d",
-                "label": "3D"
-              },
-              {
-                "value": "game",
-                "label": "ゲーム制作"
-              },
-              {
-                "value": "music",
-                "label": "音楽"
-              },
-              {
-                "value": "novel",
-                "label": "小説"
-              },
-              {
-                "value": "doll",
-                "label": "ドール"
-              },
-              {
-                "value": "art",
-                "label": "アート・デザイン"
-              },
-              {
-                "value": "program",
-                "label": "プログラム"
-              },
-              {
-                "value": "handmade",
-                "label": "創作・ハンドメイド"
-              },
-              {
-                "value": "history",
-                "label": "歴史・評論・情報"
-              },
-              {
-                "value": "railroad",
-                "label": "鉄道・旅行・ミリタリー"
-              },
-              {
-                "value": "shop",
-                "label": "ショップ"
-              },
-              {
-                "value": "other",
-                "label": "その他"
-              }
-            ],
-            "default": "all"
-          },
-          "period": {
-            "description": "Ranking period, see the table below, empty by default. Rankings cannot be combined with a keyword or a custom search order.",
-            "options": [
-              {
-                "value": "daily",
-                "label": "デイリー"
-              },
-              {
-                "value": "weekly",
-                "label": "ウィークリー"
-              },
-              {
-                "value": "monthly",
-                "label": "マンスリー"
-              },
-              {
-                "value": "all",
-                "label": "全期間"
-              }
-            ],
-            "default": ""
-          },
-          "order": {
-            "description": "Sorting, see the table below, `更新の新しい順` by default",
-            "options": [
-              {
-                "value": "updater",
-                "label": "更新の新しい順"
-              },
-              {
-                "value": "update_old",
-                "label": "更新の古い順"
-              },
-              {
-                "value": "newer",
-                "label": "投稿の新しい順"
-              },
-              {
-                "value": "create_old",
-                "label": "投稿の古い順"
-              },
-              {
-                "value": "popular",
-                "label": "お気に入り数順"
-              }
-            ],
-            "default": "updater"
-          },
-          "rating": {
-            "description": "Rating, see the table below, `すべて` by default",
-            "options": [
-              {
-                "value": "all",
-                "label": "すべて"
-              },
-              {
-                "value": "general",
-                "label": "一般のみ"
-              },
-              {
-                "value": "adult",
-                "label": "R18 のみ"
-              }
-            ],
-            "default": "all"
-          },
-          "keyword": "Keyword, empty by default"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANTIA_COOKIE",
-              "optional": true,
-              "description": "The `cookie` after login can be obtained by viewing the request header in the console, If not filled in will cause some posts that require login to read to get exceptions"
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "name": "Search",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "description": "Type\n\n| クリエイター | 投稿  | 商品     | コミッション |\n| ------------ | ----- | -------- | ------------ |\n| fanclubs     | posts | products | commissions  |\n\nCategory\n\n| 分类                   | 分类名     |\n| ---------------------- | ---------- |\n| イラスト               | illust     |\n| 漫画                   | comic      |\n| コスプレ               | cosplay    |\n| YouTuber・配信者       | youtuber   |\n| Vtuber                 | vtuber     |\n| 音声作品・ASMR         | voice      |\n| 声優・歌い手           | voiceactor |\n| アイドル               | idol       |\n| アニメ・映像・写真     | anime      |\n| 3D                     | 3d         |\n| ゲーム制作             | game       |\n| 音楽                   | music      |\n| 小説                   | novel      |\n| ドール                 | doll       |\n| アート・デザイン       | art        |\n| プログラム             | program    |\n| 創作・ハンドメイド     | handmade   |\n| 歴史・評論・情報       | history    |\n| 鉄道・旅行・ミリタリー | railroad   |\n| ショップ               | shop       |\n| その他                 | other      |\n\nRanking period\n\n| デイリー | ウィークリー | マンスリー | 全期間 |\n| -------- | ------------ | ---------- | ------ |\n| daily    | weekly       | monthly    | all    |\n\nSorting\n\n| 更新の新しい順 | 更新の古い順 | 投稿の新しい順 | 投稿の古い順 | お気に入り数順 |\n| -------------- | ------------ | -------------- | ------------ | -------------- |\n| updater        | update\\_old  | newer          | create\\_old  | popular        |\n\nRating\n\n| すべて | 一般のみ | R18 のみ |\n| ------ | -------- | -------- |\n| all    | general  | adult    |",
-        "location": "search.ts",
-        "module": () => import('@/routes/fantia/search.ts')
-      },
-      "/user/:id": {
-        "path": "/user/:id",
-        "categories": [
-          "picture"
-        ],
-        "view": 2,
-        "example": "/fantia/user/3498",
-        "parameters": {
-          "id": "User id, can be found in user profile URL"
-        },
-        "features": {
-          "requireConfig": [
-            {
-              "name": "FANTIA_COOKIE",
-              "optional": true,
-              "description": "The `cookie` after login can be obtained by viewing the request header in the console, If not filled in will cause some posts that require login to read to get exceptions"
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "fantia.jp/fanclubs/:id"
-            ]
-          }
-        ],
-        "name": "User Posts",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "location": "user.ts",
-        "module": () => import('@/routes/fantia/user.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Fantia",
-    "url": "fantia.jp",
-    "lang": "ja"
-  },
   "fanxinzhui": {
     "routes": {
       "/": {
@@ -61449,44 +61861,6 @@ export default {
     "name": "遊戲基地 Gamebase",
     "url": "news.gamebase.com.tw",
     "lang": "zh-TW"
-  },
-  "gamegene": {
-    "routes": {
-      "/news": {
-        "path": "/news",
-        "categories": [
-          "game"
-        ],
-        "example": "/gamegene/news",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "news.gamegene.cn/news"
-            ]
-          }
-        ],
-        "name": "资讯",
-        "maintainers": [
-          "lone1y-51"
-        ],
-        "url": "news.gamegene.cn/news",
-        "location": "news.ts",
-        "module": () => import('@/routes/gamegene/news.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "游戏基因",
-    "url": "gamegene.cn",
-    "lang": "zh-CN"
   },
   "gamer520": {
     "routes": {
@@ -72483,6 +72857,29 @@ export default {
     "url": "iguoguo.net",
     "lang": "zh-CN"
   },
+  "iheima": {
+    "routes": {
+      "/recommend": {
+        "path": "/recommend",
+        "categories": [
+          "new-media"
+        ],
+        "example": "/iheima/recommend",
+        "url": "www.iheima.com",
+        "name": "推荐",
+        "maintainers": [
+          "p3psi-boo"
+        ],
+        "location": "index.ts",
+        "module": () => import('@/routes/iheima/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "i黑马网",
+    "url": "www.iheima.com",
+    "description": "",
+    "lang": "zh-CN"
+  },
   "iiilab": {
     "routes": {
       "/": {
@@ -81898,40 +82295,6 @@ export default {
     ],
     "lang": "zh-CN"
   },
-  "lightnovel": {
-    "routes": {
-      "/:keywords/:security_key?": {
-        "path": "/:keywords/:security_key?",
-        "categories": [
-          "anime"
-        ],
-        "example": "/lightnovel/歡迎來到實力至上主義的教室/3cfc2dc63f3575ee42e12823188ad1b5:1709125:0",
-        "parameters": {
-          "keywords": "关键字，可以模糊匹配，但最好精确匹配",
-          "security_key": "cookie,由于文章有防爬，所以必须携带cookie请求。route中的cookie优先级高于环境变量cookie，取token中的security_key值"
-        },
-        "radar": [
-          {
-            "source": [
-              "lightNovel.us/"
-            ],
-            "target": "/:keywords/:security_key"
-          }
-        ],
-        "name": "文章更新阅读",
-        "maintainers": [
-          "nightmare-mio"
-        ],
-        "url": "lightNovel.us/",
-        "location": "light-novel.ts",
-        "module": () => import('@/routes/lightnovel/light-novel.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "轻之国度",
-    "url": "lightNovel.us",
-    "lang": "zh-CN"
-  },
   "lineageos": {
     "routes": {
       "/changes": {
@@ -87001,6 +87364,181 @@ export default {
       "name": "上海市闵行区博物馆"
     }
   },
+  "minimax": {
+    "routes": {
+      "/blog/:lang?": {
+        "path": "/blog/:lang?",
+        "name": "Blog",
+        "url": "minimax.io/blog",
+        "example": "/minimax/blog",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "parameters": {
+          "lang": {
+            "description": "Site language edition (`en` for `minimax.io`, `zh-CN` for `minimax.cn`).",
+            "default": "en",
+            "options": [
+              {
+                "value": "en",
+                "label": "English (minimax.io)"
+              },
+              {
+                "value": "zh-CN",
+                "label": "中文 (minimax.cn)"
+              }
+            ]
+          }
+        },
+        "description": "Full-text official blog and research articles from MiniMax (`minimax.io/blog` by default, or `minimax.cn/blog` with `zh-CN`). Supports the common `limit` parameter.",
+        "zh": {
+          "name": "博客",
+          "parameters": {
+            "lang": {
+              "description": "站点语言版本（默认 `en` 对应英文站 `minimax.io`，`zh-CN` 对应中文站 `minimax.cn`）。",
+              "default": "en",
+              "options": [
+                {
+                  "value": "en",
+                  "label": "English (minimax.io)"
+                },
+                {
+                  "value": "zh-CN",
+                  "label": "中文 (minimax.cn)"
+                }
+              ]
+            }
+          },
+          "description": "获取 MiniMax 官方博客与技术研究文章全文（默认英文站 `minimax.io/blog`，传入 `zh-CN` 可切换至中文站 `minimax.cn/blog`），支持通用 `limit` 参数。"
+        },
+        "radar": [
+          {
+            "source": [
+              "minimax.io/blog",
+              "www.minimax.io/blog",
+              "minimax.io/blog/:slug",
+              "www.minimax.io/blog/:slug"
+            ],
+            "target": "/blog"
+          },
+          {
+            "source": [
+              "minimax.cn/blog",
+              "www.minimax.cn/blog",
+              "minimax.cn/blog/:slug",
+              "www.minimax.cn/blog/:slug"
+            ],
+            "target": "/blog/zh-CN"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "blog.ts",
+        "module": () => import('@/routes/minimax/blog.ts')
+      },
+      "/news/:lang?": {
+        "path": "/news/:lang?",
+        "name": "News",
+        "url": "minimax.io/news",
+        "example": "/minimax/news",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "parameters": {
+          "lang": {
+            "description": "Site language edition (`en` for `minimax.io`, `zh-CN` for `minimax.cn`).",
+            "default": "en",
+            "options": [
+              {
+                "value": "en",
+                "label": "English (minimax.io)"
+              },
+              {
+                "value": "zh-CN",
+                "label": "中文 (minimax.cn)"
+              }
+            ]
+          }
+        },
+        "description": "Full-text official news and announcements from MiniMax (`minimax.io/news` by default, or `minimax.cn/news` with `zh-CN`), supporting both modern and legacy article layouts and the common `limit` parameter.",
+        "zh": {
+          "name": "新闻",
+          "parameters": {
+            "lang": {
+              "description": "站点语言版本（默认 `en` 对应英文站 `minimax.io`，`zh-CN` 对应中文站 `minimax.cn`）。",
+              "default": "en",
+              "options": [
+                {
+                  "value": "en",
+                  "label": "English (minimax.io)"
+                },
+                {
+                  "value": "zh-CN",
+                  "label": "中文 (minimax.cn)"
+                }
+              ]
+            }
+          },
+          "description": "获取 MiniMax 官方新闻、公告与生态动态全文（默认英文站 `minimax.io/news`，传入 `zh-CN` 可切换至中文站 `minimax.cn/news`），支持通用 `limit` 参数。"
+        },
+        "radar": [
+          {
+            "source": [
+              "minimax.io/news",
+              "www.minimax.io/news",
+              "minimax.io/news/:slug",
+              "www.minimax.io/news/:slug"
+            ],
+            "target": "/news"
+          },
+          {
+            "source": [
+              "minimax.cn/news",
+              "www.minimax.cn/news",
+              "minimax.cn/news/:slug",
+              "www.minimax.cn/news/:slug"
+            ],
+            "target": "/news/zh-CN"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "news.ts",
+        "module": () => import('@/routes/minimax/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "MiniMax",
+    "url": "minimax.io",
+    "lang": "en",
+    "description": "Official blog posts, research updates, and company news from MiniMax.",
+    "zh": {
+      "name": "MiniMax",
+      "description": "MiniMax（稀宇科技）官方博客、技术研究与新闻动态。"
+    }
+  },
   "missav": {
     "routes": {
       "/new": {
@@ -90788,59 +91326,6 @@ export default {
     "url": "neunews.neu.edu.cn",
     "lang": "zh-CN"
   },
-  "newmuseum": {
-    "routes": {
-      "/exhibitions/:state?": {
-        "path": "/exhibitions/:state?",
-        "categories": [
-          "travel"
-        ],
-        "example": "/newmuseum/exhibitions",
-        "parameters": {
-          "state": {
-            "description": "Exhibition status from the exhibition overview",
-            "default": "current",
-            "options": [
-              {
-                "value": "current",
-                "label": "Current exhibitions and long-term commissions"
-              },
-              {
-                "value": "upcoming",
-                "label": "Upcoming exhibitions"
-              },
-              {
-                "value": "past",
-                "label": "Past exhibitions"
-              },
-              {
-                "value": "online",
-                "label": "Online exhibitions"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "Exhibitions",
-        "maintainers": [
-          "chazeon"
-        ],
-        "location": "exhibitions.ts",
-        "module": () => import('@/routes/newmuseum/exhibitions.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "New Museum",
-    "url": "www.newmuseum.org",
-    "lang": "en"
-  },
   "newrank": {
     "routes": {
       "/douyin/:dyid": {
@@ -91125,49 +91610,6 @@ export default {
     "name": "New Yorker",
     "url": "newyorker.com",
     "lang": "en"
-  },
-  "newzmz": {
-    "routes": {
-      "/:id?/:downLinkType?": {
-        "path": "/:id?/:downLinkType?",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/newzmz/qEzRyY3v",
-        "parameters": {
-          "id": "剧集 id，可在剧集下载页 URL 中找到",
-          "downLinkType": "下载链接类型，默认为磁力链"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "newzmz.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "指定剧集",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "newzmz.com/",
-        "description": "::: tip\n[雪国列车 (剧版)](https://nzmz.xyz/details-qEzRyY3v.html) 的下载页 URL 为 `https://v.ys99.xyz/view/qEzRyY3v.html`，即剧集 id 为 `qEzRyY3v`\n:::",
-        "location": "index.ts",
-        "module": () => import('@/routes/newzmz/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "NEW 字幕组",
-    "url": "newzmz.com",
-    "lang": "zh-CN"
   },
   "nextapple": {
     "routes": {
@@ -102451,45 +102893,6 @@ export default {
     "description": "",
     "lang": "en"
   },
-  "producthunt": {
-    "routes": {
-      "/today": {
-        "path": "/today",
-        "categories": [
-          "other"
-        ],
-        "example": "/producthunt/today",
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.producthunt.com/"
-            ]
-          }
-        ],
-        "name": "Top Products Launching Today",
-        "maintainers": [
-          "miaoyafeng",
-          "Fatpandac"
-        ],
-        "url": "www.producthunt.com/",
-        "location": "today.tsx",
-        "module": () => import('@/routes/producthunt/today.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Product Hunt",
-    "url": "www.producthunt.com",
-    "description": "> 官方 Feed 地址为: <https://www.producthunt.com/feed>",
-    "lang": "en"
-  },
   "proletar": {
     "routes": {
       "/:type?/:id?": {
@@ -105691,7 +106094,7 @@ export default {
         "categories": [
           "bbs"
         ],
-        "example": "/right/forum/31",
+        "example": "/right/forum/171",
         "parameters": {
           "id": "板块 id，可在板块页 URL 中找到，默认为新手入门及其它(硬件)"
         },
@@ -107250,8 +107653,8 @@ export default {
         },
         "features": {
           "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
           "supportBT": false,
           "supportPodcast": false,
           "supportScihub": true
@@ -107270,7 +107673,7 @@ export default {
           "y9c",
           "TonyRL"
         ],
-        "description": "|  Short name |    Full name of the journal    | Route                                                                          |\n| :---------: | :----------------------------: | ------------------------------------------------------------------------------ |\n|   science   |             Science            | [/science/current/science](https://rsshub.app/science/current/science)         |\n|    sciadv   |        Science Advances        | [/science/current/sciadv](https://rsshub.app/science/current/sciadv)           |\n|  sciimmunol |       Science Immunology       | [/science/current/sciimmunol](https://rsshub.app/science/current/sciimmunol)   |\n| scirobotics |        Science Robotics        | [/science/current/scirobotics](https://rsshub.app/science/current/scirobotics) |\n|  signaling  |        Science Signaling       | [/science/current/signaling](https://rsshub.app/science/current/signaling)     |\n|     stm     | Science Translational Medicine | [/science/current/stm](https://rsshub.app/science/current/stm)                 |\n\n- Using route (`/science/current/` + \"short name for a journal\") to get current issue of a journal from AAAS.\n- Leaving it empty (`/science/current`) to get update from Science.",
+        "description": "|  Short name |    Full name of the journal    | Route                                                                          |\n| :---------: | :----------------------------: | ------------------------------------------------------------------------------ |\n|   science   |             Science            | [/science/current/science](https://rsshub.app/science/current/science)         |\n|    sciadv   |        Science Advances        | [/science/current/sciadv](https://rsshub.app/science/current/sciadv)           |\n|  sciimmunol |       Science Immunology       | [/science/current/sciimmunol](https://rsshub.app/science/current/sciimmunol)   |\n| scirobotics |        Science Robotics        | [/science/current/scirobotics](https://rsshub.app/science/current/scirobotics) |\n|  signaling  |        Science Signaling       | [/science/current/signaling](https://rsshub.app/science/current/signaling)     |\n|     stm     | Science Translational Medicine | [/science/current/stm](https://rsshub.app/science/current/stm)                 |\n\n- Using route (`/science/current/` + \"short name for a journal\") to get current issue of a journal from AAAS.\n- Leaving it empty (`/science/current`) to get update from Science.\n- Abstracts are included when available from Crossref.",
         "location": "current.ts",
         "module": () => import('@/routes/science/current.ts')
       },
@@ -121011,35 +121414,6 @@ export default {
     "url": "www.toutiao.com",
     "lang": "zh-CN"
   },
-  "towardsdatascience": {
-    "routes": {
-      "/latest": {
-        "path": "/latest",
-        "categories": [
-          "blog"
-        ],
-        "example": "/towardsdatascience/latest",
-        "radar": [
-          {
-            "source": [
-              "towardsdatascience.com/"
-            ]
-          }
-        ],
-        "name": "Latest articles",
-        "maintainers": [
-          "mintyfrankie"
-        ],
-        "url": "towardsdatascience.com/latest",
-        "location": "latest.ts",
-        "module": () => import('@/routes/towardsdatascience/latest.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Towards Data Science",
-    "url": "towardsdatascience.com",
-    "lang": "en"
-  },
   "tpre": {
     "routes": {
       "/cqzr": {
@@ -125558,451 +125932,6 @@ export default {
     "name": "Western Digital",
     "url": "support.wdc.com",
     "lang": "en"
-  },
-  "wdfxw": {
-    "routes": {
-      "/bookfree/:id?": {
-        "path": "/bookfree/:id?",
-        "name": "免费区",
-        "url": "www.wdfxw.net",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "example": "/wdfxw/bookfree",
-        "parameters": {
-          "id": {
-            "description": "分类，默认为空，即全部，可在对应分类页 URL 中找到",
-            "options": [
-              {
-                "label": "全部",
-                "value": ""
-              },
-              {
-                "label": "行业标准",
-                "value": "00002"
-              },
-              {
-                "label": "国家标准GB",
-                "value": "00001"
-              },
-              {
-                "label": "国外标准",
-                "value": "00003"
-              },
-              {
-                "label": "监理资料",
-                "value": "00004"
-              },
-              {
-                "label": "施工组织设计",
-                "value": "00005"
-              },
-              {
-                "label": "土木工程毕业设计论文",
-                "value": "00006"
-              },
-              {
-                "label": "机械类毕业设计论文",
-                "value": "00007"
-              },
-              {
-                "label": "小学课件教学资料",
-                "value": "00008"
-              },
-              {
-                "label": "初中课件教学资料",
-                "value": "00009"
-              },
-              {
-                "label": "高中课件教学资料",
-                "value": "00010"
-              },
-              {
-                "label": "工作计划个人总结",
-                "value": "00011"
-              },
-              {
-                "label": "中学小学教案导学案与教学设计",
-                "value": "00012"
-              },
-              {
-                "label": "作文大全",
-                "value": "00013"
-              },
-              {
-                "label": "幼儿教育",
-                "value": "00014"
-              },
-              {
-                "label": "论文",
-                "value": "00015"
-              },
-              {
-                "label": "财务管理",
-                "value": "00016"
-              },
-              {
-                "label": "管理信息化",
-                "value": "00017"
-              },
-              {
-                "label": "行业分类",
-                "value": "00018"
-              },
-              {
-                "label": "合同样本",
-                "value": "00019"
-              },
-              {
-                "label": "品质管理",
-                "value": "00020"
-              },
-              {
-                "label": "企业管理",
-                "value": "00021"
-              },
-              {
-                "label": "人力资源",
-                "value": "00022"
-              },
-              {
-                "label": "生产管理",
-                "value": "00023"
-              },
-              {
-                "label": "市场营销",
-                "value": "00024"
-              },
-              {
-                "label": "制度表格",
-                "value": "00025"
-              },
-              {
-                "label": "行业资料",
-                "value": "00026"
-              },
-              {
-                "label": "国家标准",
-                "value": "00027"
-              },
-              {
-                "label": "软件教程",
-                "value": "00028"
-              },
-              {
-                "label": "标准汇编",
-                "value": "00029"
-              },
-              {
-                "label": "其他",
-                "value": "00030"
-              },
-              {
-                "label": "职业资格考试",
-                "value": "00031"
-              },
-              {
-                "label": "股票证券行业研究报告(研报）",
-                "value": "00032"
-              },
-              {
-                "label": "基金申请",
-                "value": "00033"
-              },
-              {
-                "label": "教师资格证考试资料",
-                "value": "00034"
-              },
-              {
-                "label": "专利说明书",
-                "value": "00035"
-              }
-            ]
-          }
-        },
-        "description": "::: tip\n订阅 [行业标准](https://www.wdfxw.net/bookfree-00002.html)，其源网址为 `https://www.wdfxw.net/bookfree-00002.html`，请参考该 URL 指定部分构成参数，此时路由为 [`/wdfxw/bookfree/00002`](https://rsshub.app/wdfxw/bookfree/00002)。\n:::\n\n<details>\n  <summary>更多分类</summary>\n\n| 分类                                                                      | ID                                               |\n| ------------------------------------------------------------------------- | ------------------------------------------------ |\n| [全部](https://www.wdfxw.net/bookfree.html)                               | [<无>](https://rsshub.app/wdfxw/bookfree)        |\n| [行业标准](https://www.wdfxw.net/bookfree-00002.html)                     | [00002](https://rsshub.app/wdfxw/bookfree/00002) |\n| [国家标准 GB](https://www.wdfxw.net/bookfree-00001.html)                  | [00001](https://rsshub.app/wdfxw/bookfree/00001) |\n| [国外标准](https://www.wdfxw.net/bookfree-00003.html)                     | [00003](https://rsshub.app/wdfxw/bookfree/00003) |\n| [监理资料](https://www.wdfxw.net/bookfree-00004.html)                     | [00004](https://rsshub.app/wdfxw/bookfree/00004) |\n| [施工组织设计](https://www.wdfxw.net/bookfree-00005.html)                 | [00005](https://rsshub.app/wdfxw/bookfree/00005) |\n| [土木工程毕业设计论文](https://www.wdfxw.net/bookfree-00006.html)         | [00006](https://rsshub.app/wdfxw/bookfree/00006) |\n| [机械类毕业设计论文](https://www.wdfxw.net/bookfree-00007.html)           | [00007](https://rsshub.app/wdfxw/bookfree/00007) |\n| [小学课件教学资料](https://www.wdfxw.net/bookfree-00008.html)             | [00008](https://rsshub.app/wdfxw/bookfree/00008) |\n| [初中课件教学资料](https://www.wdfxw.net/bookfree-00009.html)             | [00009](https://rsshub.app/wdfxw/bookfree/00009) |\n| [高中课件教学资料](https://www.wdfxw.net/bookfree-00010.html)             | [00010](https://rsshub.app/wdfxw/bookfree/00010) |\n| [工作计划个人总结](https://www.wdfxw.net/bookfree-00011.html)             | [00011](https://rsshub.app/wdfxw/bookfree/00011) |\n| [中学小学教案导学案与教学设计](https://www.wdfxw.net/bookfree-00012.html) | [00012](https://rsshub.app/wdfxw/bookfree/00012) |\n| [作文大全](https://www.wdfxw.net/bookfree-00013.html)                     | [00013](https://rsshub.app/wdfxw/bookfree/00013) |\n| [幼儿教育](https://www.wdfxw.net/bookfree-00014.html)                     | [00014](https://rsshub.app/wdfxw/bookfree/00014) |\n| [论文](https://www.wdfxw.net/bookfree-00015.html)                         | [00015](https://rsshub.app/wdfxw/bookfree/00015) |\n| [财务管理](https://www.wdfxw.net/bookfree-00016.html)                     | [00016](https://rsshub.app/wdfxw/bookfree/00016) |\n| [管理信息化](https://www.wdfxw.net/bookfree-00017.html)                   | [00017](https://rsshub.app/wdfxw/bookfree/00017) |\n| [行业分类](https://www.wdfxw.net/bookfree-00018.html)                     | [00018](https://rsshub.app/wdfxw/bookfree/00018) |\n| [合同样本](https://www.wdfxw.net/bookfree-00019.html)                     | [00019](https://rsshub.app/wdfxw/bookfree/00019) |\n| [品质管理](https://www.wdfxw.net/bookfree-00020.html)                     | [00020](https://rsshub.app/wdfxw/bookfree/00020) |\n| [企业管理](https://www.wdfxw.net/bookfree-00021.html)                     | [00021](https://rsshub.app/wdfxw/bookfree/00021) |\n| [人力资源](https://www.wdfxw.net/bookfree-00022.html)                     | [00022](https://rsshub.app/wdfxw/bookfree/00022) |\n| [生产管理](https://www.wdfxw.net/bookfree-00023.html)                     | [00023](https://rsshub.app/wdfxw/bookfree/00023) |\n| [市场营销](https://www.wdfxw.net/bookfree-00024.html)                     | [00024](https://rsshub.app/wdfxw/bookfree/00024) |\n| [制度表格](https://www.wdfxw.net/bookfree-00025.html)                     | [00025](https://rsshub.app/wdfxw/bookfree/00025) |\n| [行业资料](https://www.wdfxw.net/bookfree-00026.html)                     | [00026](https://rsshub.app/wdfxw/bookfree/00026) |\n| [国家标准](https://www.wdfxw.net/bookfree-00027.html)                     | [00027](https://rsshub.app/wdfxw/bookfree/00027) |\n| [软件教程](https://www.wdfxw.net/bookfree-00028.html)                     | [00028](https://rsshub.app/wdfxw/bookfree/00028) |\n| [标准汇编](https://www.wdfxw.net/bookfree-00029.html)                     | [00029](https://rsshub.app/wdfxw/bookfree/00029) |\n| [其他](https://www.wdfxw.net/bookfree-00030.html)                         | [00030](https://rsshub.app/wdfxw/bookfree/00030) |\n| [职业资格考试](https://www.wdfxw.net/bookfree-00031.html)                 | [00031](https://rsshub.app/wdfxw/bookfree/00031) |\n| [股票证券行业研究报告 (研报）](https://www.wdfxw.net/bookfree-00032.html) | [00032](https://rsshub.app/wdfxw/bookfree/00032) |\n| [基金申请](https://www.wdfxw.net/bookfree-00033.html)                     | [00033](https://rsshub.app/wdfxw/bookfree/00033) |\n| [教师资格证考试资料](https://www.wdfxw.net/bookfree-00034.html)           | [00034](https://rsshub.app/wdfxw/bookfree/00034) |\n| [专利说明书](https://www.wdfxw.net/bookfree-00035.html)                   | [00035](https://rsshub.app/wdfxw/bookfree/00035) |\n\n</details>",
-        "categories": [
-          "reading"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.wdfxw.net"
-            ],
-            "target": "/bookfree"
-          },
-          {
-            "title": "全部",
-            "source": [
-              "www.wdfxw.net/bookfree.html"
-            ],
-            "target": "/bookfree"
-          },
-          {
-            "title": "行业标准",
-            "source": [
-              "www.wdfxw.net/bookfree-00002.html"
-            ],
-            "target": "/bookfree/00002"
-          },
-          {
-            "title": "国家标准GB",
-            "source": [
-              "www.wdfxw.net/bookfree-00001.html"
-            ],
-            "target": "/bookfree/00001"
-          },
-          {
-            "title": "国外标准",
-            "source": [
-              "www.wdfxw.net/bookfree-00003.html"
-            ],
-            "target": "/bookfree/00003"
-          },
-          {
-            "title": "监理资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00004.html"
-            ],
-            "target": "/bookfree/00004"
-          },
-          {
-            "title": "施工组织设计",
-            "source": [
-              "www.wdfxw.net/bookfree-00005.html"
-            ],
-            "target": "/bookfree/00005"
-          },
-          {
-            "title": "土木工程毕业设计论文",
-            "source": [
-              "www.wdfxw.net/bookfree-00006.html"
-            ],
-            "target": "/bookfree/00006"
-          },
-          {
-            "title": "机械类毕业设计论文",
-            "source": [
-              "www.wdfxw.net/bookfree-00007.html"
-            ],
-            "target": "/bookfree/00007"
-          },
-          {
-            "title": "小学课件教学资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00008.html"
-            ],
-            "target": "/bookfree/00008"
-          },
-          {
-            "title": "初中课件教学资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00009.html"
-            ],
-            "target": "/bookfree/00009"
-          },
-          {
-            "title": "高中课件教学资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00010.html"
-            ],
-            "target": "/bookfree/00010"
-          },
-          {
-            "title": "工作计划个人总结",
-            "source": [
-              "www.wdfxw.net/bookfree-00011.html"
-            ],
-            "target": "/bookfree/00011"
-          },
-          {
-            "title": "中学小学教案导学案与教学设计",
-            "source": [
-              "www.wdfxw.net/bookfree-00012.html"
-            ],
-            "target": "/bookfree/00012"
-          },
-          {
-            "title": "作文大全",
-            "source": [
-              "www.wdfxw.net/bookfree-00013.html"
-            ],
-            "target": "/bookfree/00013"
-          },
-          {
-            "title": "幼儿教育",
-            "source": [
-              "www.wdfxw.net/bookfree-00014.html"
-            ],
-            "target": "/bookfree/00014"
-          },
-          {
-            "title": "论文",
-            "source": [
-              "www.wdfxw.net/bookfree-00015.html"
-            ],
-            "target": "/bookfree/00015"
-          },
-          {
-            "title": "财务管理",
-            "source": [
-              "www.wdfxw.net/bookfree-00016.html"
-            ],
-            "target": "/bookfree/00016"
-          },
-          {
-            "title": "管理信息化",
-            "source": [
-              "www.wdfxw.net/bookfree-00017.html"
-            ],
-            "target": "/bookfree/00017"
-          },
-          {
-            "title": "行业分类",
-            "source": [
-              "www.wdfxw.net/bookfree-00018.html"
-            ],
-            "target": "/bookfree/00018"
-          },
-          {
-            "title": "合同样本",
-            "source": [
-              "www.wdfxw.net/bookfree-00019.html"
-            ],
-            "target": "/bookfree/00019"
-          },
-          {
-            "title": "品质管理",
-            "source": [
-              "www.wdfxw.net/bookfree-00020.html"
-            ],
-            "target": "/bookfree/00020"
-          },
-          {
-            "title": "企业管理",
-            "source": [
-              "www.wdfxw.net/bookfree-00021.html"
-            ],
-            "target": "/bookfree/00021"
-          },
-          {
-            "title": "人力资源",
-            "source": [
-              "www.wdfxw.net/bookfree-00022.html"
-            ],
-            "target": "/bookfree/00022"
-          },
-          {
-            "title": "生产管理",
-            "source": [
-              "www.wdfxw.net/bookfree-00023.html"
-            ],
-            "target": "/bookfree/00023"
-          },
-          {
-            "title": "市场营销",
-            "source": [
-              "www.wdfxw.net/bookfree-00024.html"
-            ],
-            "target": "/bookfree/00024"
-          },
-          {
-            "title": "制度表格",
-            "source": [
-              "www.wdfxw.net/bookfree-00025.html"
-            ],
-            "target": "/bookfree/00025"
-          },
-          {
-            "title": "行业资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00026.html"
-            ],
-            "target": "/bookfree/00026"
-          },
-          {
-            "title": "国家标准",
-            "source": [
-              "www.wdfxw.net/bookfree-00027.html"
-            ],
-            "target": "/bookfree/00027"
-          },
-          {
-            "title": "软件教程",
-            "source": [
-              "www.wdfxw.net/bookfree-00028.html"
-            ],
-            "target": "/bookfree/00028"
-          },
-          {
-            "title": "标准汇编",
-            "source": [
-              "www.wdfxw.net/bookfree-00029.html"
-            ],
-            "target": "/bookfree/00029"
-          },
-          {
-            "title": "其他",
-            "source": [
-              "www.wdfxw.net/bookfree-00030.html"
-            ],
-            "target": "/bookfree/00030"
-          },
-          {
-            "title": "职业资格考试",
-            "source": [
-              "www.wdfxw.net/bookfree-00031.html"
-            ],
-            "target": "/bookfree/00031"
-          },
-          {
-            "title": "股票证券行业研究报告(研报）",
-            "source": [
-              "www.wdfxw.net/bookfree-00032.html"
-            ],
-            "target": "/bookfree/00032"
-          },
-          {
-            "title": "基金申请",
-            "source": [
-              "www.wdfxw.net/bookfree-00033.html"
-            ],
-            "target": "/bookfree/00033"
-          },
-          {
-            "title": "教师资格证考试资料",
-            "source": [
-              "www.wdfxw.net/bookfree-00034.html"
-            ],
-            "target": "/bookfree/00034"
-          },
-          {
-            "title": "专利说明书",
-            "source": [
-              "www.wdfxw.net/bookfree-00035.html"
-            ],
-            "target": "/bookfree/00035"
-          }
-        ],
-        "view": 0,
-        "location": "bookfree.tsx",
-        "module": () => import('@/routes/wdfxw/bookfree.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "WDFXW文档分享网",
-    "url": "wdfxw.net",
-    "description": "",
-    "lang": "zh"
   },
   "web3caff": {
     "routes": {
@@ -133491,31 +133420,6 @@ export default {
     "url": "wap.zuel.edu.cn",
     "lang": "zh-CN"
   },
-  "zuiyou": {
-    "routes": {
-      "/user/:mid": {
-        "path": "/user/:mid",
-        "name": "用户动态",
-        "categories": [
-          "social-media"
-        ],
-        "maintainers": [
-          "DIYgod"
-        ],
-        "example": "/zuiyou/user/298793092",
-        "parameters": {
-          "mid": "用户 ID，即最右分享主页链接中 `mid` 参数的值。"
-        },
-        "description": "订阅用户公开分享主页首屏中的动态，包括文字、图片和视频。",
-        "location": "user.tsx",
-        "module": () => import('@/routes/zuiyou/user.tsx')
-      }
-    },
-    "apiRoutes": {},
-    "name": "最右",
-    "url": "www.izuiyou.com",
-    "lang": "zh-CN"
-  },
   "zxcs": {
     "routes": {
       "/novel/:type": {
@@ -135110,6 +135014,319 @@ export default {
     ],
     "lang": "zh-CN"
   },
+  "80lv": {
+    "routes": {
+      "/articles/:category?": {
+        "path": "/articles/:category?",
+        "name": "Articles",
+        "url": "80.lv/articles",
+        "example": "/80lv/articles",
+        "categories": [
+          "game"
+        ],
+        "view": 0,
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "parameters": {
+          "category": {
+            "description": "Category slug from `https://80.lv/articles/:category` (`all` or omitted for all articles; supports `news`, `interview`, `game-development`, `environment-art`, `tech`, `vfx`, `80-level-china`, etc.).",
+            "default": "all",
+            "options": [
+              {
+                "value": "all",
+                "label": "All Articles"
+              },
+              {
+                "value": "news",
+                "label": "News"
+              },
+              {
+                "value": "interview",
+                "label": "Interviews"
+              },
+              {
+                "value": "game-development",
+                "label": "Game Development"
+              },
+              {
+                "value": "gamedev",
+                "label": "Gamedev"
+              },
+              {
+                "value": "environment-art",
+                "label": "Environment Art"
+              },
+              {
+                "value": "character-art",
+                "label": "Character Art"
+              },
+              {
+                "value": "vfx",
+                "label": "VFX"
+              },
+              {
+                "value": "props",
+                "label": "Props"
+              },
+              {
+                "value": "animation",
+                "label": "Animation"
+              },
+              {
+                "value": "materials",
+                "label": "Materials"
+              },
+              {
+                "value": "tech",
+                "label": "Tech"
+              },
+              {
+                "value": "events",
+                "label": "Events"
+              },
+              {
+                "value": "digest",
+                "label": "Digest"
+              },
+              {
+                "value": "feature",
+                "label": "Feature"
+              },
+              {
+                "value": "marketplace",
+                "label": "Marketplace"
+              },
+              {
+                "value": "game-biz-institute",
+                "label": "GBI"
+              },
+              {
+                "value": "80-level-china",
+                "label": "80 Level China"
+              }
+            ]
+          }
+        },
+        "description": "Full-text articles from 80 Level covering game development, environment/character art, VFX, tech, and developer interviews. Fetches 20 entries by default; supports the common `limit` query parameter (1-100).",
+        "zh": {
+          "name": "文章",
+          "parameters": {
+            "category": {
+              "description": "分类标识（对应 `https://80.lv/articles/:category`，默认 `all` 或留空为全部文章；支持 `news`、`interview`、`game-development`、`environment-art`、`tech`、`vfx`、`80-level-china` 等）。",
+              "default": "all",
+              "options": [
+                {
+                  "value": "all",
+                  "label": "All Articles"
+                },
+                {
+                  "value": "news",
+                  "label": "News"
+                },
+                {
+                  "value": "interview",
+                  "label": "Interviews"
+                },
+                {
+                  "value": "game-development",
+                  "label": "Game Development"
+                },
+                {
+                  "value": "gamedev",
+                  "label": "Gamedev"
+                },
+                {
+                  "value": "environment-art",
+                  "label": "Environment Art"
+                },
+                {
+                  "value": "character-art",
+                  "label": "Character Art"
+                },
+                {
+                  "value": "vfx",
+                  "label": "VFX"
+                },
+                {
+                  "value": "props",
+                  "label": "Props"
+                },
+                {
+                  "value": "animation",
+                  "label": "Animation"
+                },
+                {
+                  "value": "materials",
+                  "label": "Materials"
+                },
+                {
+                  "value": "tech",
+                  "label": "Tech"
+                },
+                {
+                  "value": "events",
+                  "label": "Events"
+                },
+                {
+                  "value": "digest",
+                  "label": "Digest"
+                },
+                {
+                  "value": "feature",
+                  "label": "Feature"
+                },
+                {
+                  "value": "marketplace",
+                  "label": "Marketplace"
+                },
+                {
+                  "value": "game-biz-institute",
+                  "label": "GBI"
+                },
+                {
+                  "value": "80-level-china",
+                  "label": "80 Level China"
+                }
+              ]
+            }
+          },
+          "description": "获取 80 Level 官方文章全文（涵盖游戏开发、环境与角色美术、VFX、图形技术及开发者专访）。默认获取 20 篇，支持通用 `limit` 参数（1-100）。"
+        },
+        "radar": [
+          {
+            "source": [
+              "80.lv/",
+              "80.lv/articles"
+            ],
+            "target": "/articles"
+          },
+          {
+            "source": [
+              "80.lv/articles/news"
+            ],
+            "target": "/articles/news"
+          },
+          {
+            "source": [
+              "80.lv/articles/interview"
+            ],
+            "target": "/articles/interview"
+          },
+          {
+            "source": [
+              "80.lv/articles/game-development"
+            ],
+            "target": "/articles/game-development"
+          },
+          {
+            "source": [
+              "80.lv/articles/gamedev"
+            ],
+            "target": "/articles/gamedev"
+          },
+          {
+            "source": [
+              "80.lv/articles/environment-art"
+            ],
+            "target": "/articles/environment-art"
+          },
+          {
+            "source": [
+              "80.lv/articles/character-art"
+            ],
+            "target": "/articles/character-art"
+          },
+          {
+            "source": [
+              "80.lv/articles/vfx"
+            ],
+            "target": "/articles/vfx"
+          },
+          {
+            "source": [
+              "80.lv/articles/props"
+            ],
+            "target": "/articles/props"
+          },
+          {
+            "source": [
+              "80.lv/articles/animation"
+            ],
+            "target": "/articles/animation"
+          },
+          {
+            "source": [
+              "80.lv/articles/materials"
+            ],
+            "target": "/articles/materials"
+          },
+          {
+            "source": [
+              "80.lv/articles/tech"
+            ],
+            "target": "/articles/tech"
+          },
+          {
+            "source": [
+              "80.lv/articles/events"
+            ],
+            "target": "/articles/events"
+          },
+          {
+            "source": [
+              "80.lv/articles/digest"
+            ],
+            "target": "/articles/digest"
+          },
+          {
+            "source": [
+              "80.lv/articles/feature"
+            ],
+            "target": "/articles/feature"
+          },
+          {
+            "source": [
+              "80.lv/articles/marketplace"
+            ],
+            "target": "/articles/marketplace"
+          },
+          {
+            "source": [
+              "80.lv/articles/game-biz-institute"
+            ],
+            "target": "/articles/game-biz-institute"
+          },
+          {
+            "source": [
+              "80.lv/articles/80-level-china"
+            ],
+            "target": "/articles/80-level-china"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "articles.ts",
+        "module": () => import('@/routes/80lv/articles.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "80 Level",
+    "url": "80.lv",
+    "lang": "en",
+    "description": "Digital art, game development breakdowns, industry news, and technical interviews from 80 Level.",
+    "zh": {
+      "name": "80 Level",
+      "description": "80 Level 游戏美术、图形技术、行业资讯与开发者专访平台。"
+    }
+  },
   "8world": {
     "routes": {
       "/:category?": {
@@ -135149,115 +135366,6 @@ export default {
     "apiRoutes": {},
     "name": "8 视界",
     "url": "8world.com",
-    "lang": "zh-CN"
-  },
-  "95mm": {
-    "routes": {
-      "/category/:category": {
-        "path": "/category/:category",
-        "categories": [
-          "picture"
-        ],
-        "example": "/95mm/category/1",
-        "parameters": {
-          "category": "集合，见下表"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "95mm.org/"
-            ]
-          }
-        ],
-        "name": "集合",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "95mm.org/",
-        "description": "| 清纯唯美 | 摄影私房 | 明星写真 | 三次元 | 异域美景 | 性感妖姬 | 游戏主题 | 美女壁纸 |\n| -------- | -------- | -------- | ------ | -------- | -------- | -------- | -------- |\n| 1        | 2        | 4        | 5      | 6        | 7        | 9        | 11       |",
-        "location": "category.ts",
-        "module": () => import('@/routes/95mm/category.ts')
-      },
-      "/tab/:tab?": {
-        "path": "/tab/:tab?",
-        "categories": [
-          "picture"
-        ],
-        "example": "/95mm/tab/热门",
-        "parameters": {
-          "tab": "分类，见下表，默认为最新"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "95mm.org/"
-            ]
-          }
-        ],
-        "name": "分类",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "95mm.org/",
-        "description": "| 最新 | 热门 | 校花 | 森系 | 清纯 | 童颜 | 嫩模 | 少女 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |",
-        "location": "tab.ts",
-        "module": () => import('@/routes/95mm/tab.ts')
-      },
-      "/tag/:tag": {
-        "path": "/tag/:tag",
-        "categories": [
-          "picture"
-        ],
-        "example": "/95mm/tag/黑丝",
-        "parameters": {
-          "tag": "标签，可在对应标签页中找到"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false,
-          "nsfw": true
-        },
-        "radar": [
-          {
-            "source": [
-              "95mm.org/"
-            ]
-          }
-        ],
-        "name": "标签",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "95mm.org/",
-        "location": "tag.ts",
-        "module": () => import('@/routes/95mm/tag.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "MM 范",
-    "url": "95mm.org",
     "lang": "zh-CN"
   },
   "9to5": {
@@ -135959,116 +136067,6 @@ export default {
     "apiRoutes": {},
     "name": "AP News",
     "url": "apnews.com",
-    "lang": "en"
-  },
-  "arcteryx": {
-    "routes": {
-      "/regear/new-arrivals": {
-        "path": "/regear/new-arrivals",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/arcteryx/regear/new-arrivals",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.resale.arcteryx.com/collections/new-arrivals",
-              "www.resale.arcteryx.com/"
-            ]
-          },
-          {
-            "source": [
-              "regear.arcteryx.com/"
-            ]
-          }
-        ],
-        "name": "Regear New Arrivals",
-        "maintainers": [
-          "IvanWng97"
-        ],
-        "url": "www.resale.arcteryx.com/collections/new-arrivals",
-        "location": "regear-new-arrivals.tsx",
-        "module": () => import('@/routes/arcteryx/regear-new-arrivals.tsx')
-      },
-      "/new-arrivals/:country/:gender": {
-        "path": "/new-arrivals/:country/:gender",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/arcteryx/new-arrivals/us/mens",
-        "parameters": {
-          "country": "country",
-          "gender": "gender"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "arcteryx.com/:country/en/c/:gender/new-arrivals"
-            ]
-          }
-        ],
-        "name": "New Arrivals",
-        "maintainers": [
-          "IvanWng97"
-        ],
-        "description": "Country\n\n| United States | Canada | United Kingdom |\n| ------------- | ------ | -------------- |\n| us            | ca     | gb             |\n\ngender\n\n| male | female |\n| ---- | ------ |\n| mens | womens |\n\n::: tip\nParameter `country` can be found within the url of `Arcteryx` website.\n:::",
-        "location": "new-arrivals.ts",
-        "module": () => import('@/routes/arcteryx/new-arrivals.ts')
-      },
-      "/outlet/:country/:gender": {
-        "path": "/outlet/:country/:gender",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/arcteryx/outlet/us/mens",
-        "parameters": {
-          "country": "country",
-          "gender": "gender"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "outlet.arcteryx.com/:country/en/c/:gender"
-            ]
-          }
-        ],
-        "name": "Outlet",
-        "maintainers": [
-          "IvanWng97"
-        ],
-        "description": "Country\n\n| United States | Canada | United Kingdom |\n| ------------- | ------ | -------------- |\n| us            | ca     | gb             |\n\ngender\n\n| male | female |\n| ---- | ------ |\n| mens | womens |\n\n::: tip\nParameter `country` can be found within the url of `Arcteryx` website.\n:::",
-        "location": "outlet.ts",
-        "module": () => import('@/routes/arcteryx/outlet.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Arcteryx",
-    "url": "arcteryx.com",
     "lang": "en"
   },
   "arm": {
@@ -144073,113 +144071,6 @@ export default {
     "url": "furaffinity.net",
     "lang": "en"
   },
-  "furstar": {
-    "routes": {
-      "/artists/:lang?": {
-        "path": "/artists/:lang?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/furstar/artists/cn",
-        "parameters": {
-          "lang": "语言, 留空为jp, 支持cn, en"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "furstar.jp/"
-            ],
-            "target": "/artists"
-          }
-        ],
-        "name": "画师列表",
-        "maintainers": [
-          "NeverBehave"
-        ],
-        "url": "furstar.jp/",
-        "location": "artists.ts",
-        "module": () => import('@/routes/furstar/artists.ts')
-      },
-      "/archive/:lang?": {
-        "path": "/archive/:lang?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/furstar/archive/cn",
-        "parameters": {
-          "lang": "语言, 留空为jp, 支持cn, en"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "furstar.jp/:lang/archive.php",
-              "furstar.jp/archive.php"
-            ],
-            "target": "/archive/:lang"
-          }
-        ],
-        "name": "已经出售的角色列表",
-        "maintainers": [
-          "NeverBehave"
-        ],
-        "location": "archive.ts",
-        "module": () => import('@/routes/furstar/archive.ts')
-      },
-      "/characters/:lang?": {
-        "path": "/characters/:lang?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/furstar/characters/cn",
-        "parameters": {
-          "lang": "语言, 留空为jp, 支持cn, en"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "furstar.jp/:lang",
-              "furstar.jp/"
-            ],
-            "target": "/characters/:lang"
-          }
-        ],
-        "name": "最新售卖角色列表",
-        "maintainers": [
-          "NeverBehave"
-        ],
-        "location": "index.ts",
-        "module": () => import('@/routes/furstar/index.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "Furstar",
-    "url": "furstar.jp",
-    "lang": "ja"
-  },
   "gamer": {
     "routes": {
       "/ani/anime/:sn": {
@@ -144867,92 +144758,6 @@ export default {
     "apiRoutes": {},
     "name": "格隆汇",
     "url": "gelonghui.com",
-    "lang": "zh-CN"
-  },
-  "getitfree": {
-    "routes": {
-      "/category/:id{.+}?": {
-        "path": "/category/:id{.+}?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/getitfree/category/pc",
-        "parameters": {
-          "id": "分类，见下表，可在对应分类页中找到，默认为所有类别"
-        },
-        "radar": [
-          {
-            "source": [
-              "getitfree.cn/category/:id"
-            ],
-            "target": "/category/:id"
-          }
-        ],
-        "name": "分类",
-        "maintainers": [
-          "sanmmm",
-          "nczitzk"
-        ],
-        "url": "getitfree.cn",
-        "description": "::: tip\n可以叠加使用得到分类结果并集，如 [`/getitfree/category/pc,android`](https://rsshub.app/getitfree/category/pc,android)\n\n亦可与标签组合使用，如 [`/getitfree/category/pc/tag/ai`](https://rsshub.app/getitfree/category/pc/tag/ai)\n:::\n\n| 所有类别 | Android | iOS | Mac | PC | UWP | 公告         | 永久免费 | 限时免费 | 正版折扣 |\n| -------- | ------- | --- | --- | -- | --- | ------------ | -------- | -------- | -------- |\n|          | android | ios | mac | pc | uwp | notification | free     | giveaway | discount |",
-        "location": "index.ts",
-        "module": () => import('@/routes/getitfree/index.ts')
-      },
-      "/search/:keyword": {
-        "path": "/search/:keyword",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/getitfree/search/windows",
-        "parameters": {
-          "keyword": "关键字"
-        },
-        "radar": [
-          {
-            "source": [
-              "getitfree.cn/"
-            ]
-          }
-        ],
-        "name": "搜索",
-        "maintainers": [
-          "sanmmm",
-          "nczitzk"
-        ],
-        "url": "getitfree.cn",
-        "location": "search.ts",
-        "module": () => import('@/routes/getitfree/search.ts')
-      },
-      "/tag/:id{.+}?": {
-        "path": "/tag/:id{.+}?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/getitfree/tag/ai",
-        "parameters": {
-          "id": "标签，见下表，可在对应标签页中找到，默认为所有标签"
-        },
-        "radar": [
-          {
-            "source": [
-              "getitfree.cn/tag/:id"
-            ],
-            "target": "/tag/:id"
-          }
-        ],
-        "name": "标签",
-        "maintainers": [
-          "nczitzk"
-        ],
-        "url": "getitfree.cn",
-        "description": "::: tip\n可以叠加使用得到标签结果并集，如 [`/getitfree/tag/ai,office`](https://rsshub.app/getitfree/tag/ai,office)\n:::\n\n| AI | Android | DVD | GIF | iCloud |\n| -- | ------- | --- | --- | ------ |\n\n| ICON | iOS | iPhone | Leawo | Mac |\n| ---- | --- | ------ | ----- | --- |\n\n| Markdown | OCR | Office | Office 办公 | PDF |\n| -------- | --- | ------ | ----------- | --- |\n\n| PDF 转换 | Windows | 下载 | 书签管理 | 健康 |\n| -------- | ------- | ---- | -------- | ---- |\n\n| 全平台 | 办公软件 | 加密保护 | 卸载 / 清理 / 优化 | 卸载清理 |\n| ------ | -------- | -------- | ------------------ | -------- |\n\n| 图像处理 | 图片 / 编辑 / 管理 | 壁纸 | 备份 / 恢复 / 加密 | 备份恢复 |\n| -------- | ------------------ | ---- | ------------------ | -------- |\n\n| 字体 | 学习 | 密码管理 | 导航 | 开始菜单 |\n| ---- | ---- | -------- | ---- | -------- |\n\n| 录屏截图 | 影音 / 刻录 / 转换 | 投屏镜像 | 提醒 | 摄影 |\n| -------- | ------------------ | -------- | ---- | ---- |\n\n| 播放器 | 收藏夹 | 效率工具 | 数据传输 | 数据恢复 |\n| ------ | ------ | -------- | -------- | -------- |\n\n| 数据擦除 | 文件管理 | 文档 / 转换 / 压缩 | 文档扫描 | 日历 |\n| -------- | -------- | ------------------ | -------- | ---- |\n\n| 杀毒防护 | 查重 | 正版特惠 | 水印 | 清理优化 |\n| -------- | ---- | -------- | ---- | -------- |\n\n| 滤镜 | 硬件外设 | 硬盘 / 分区 / 驱动 | 硬盘检测 | 稍后阅读 |\n| ---- | -------- | ------------------ | -------- | -------- |\n\n| 笔记 | 系统工具 | 素材 | 网络 / 安全 / 传输 | 网络安全 |\n| ---- | -------- | ---- | ------------------ | -------- |\n\n| 色彩 | 视频剪辑 | 视频转换 | 记账 | 设计 |\n| ---- | -------- | -------- | ---- | ---- |\n\n| 软件卸载 | 远程控制 | 音乐 | 音频 | 驱动 |\n| -------- | -------- | ---- | ---- | ---- |",
-        "location": "tag.ts",
-        "module": () => import('@/routes/getitfree/tag.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "正版中国",
-    "url": "getitfree.cn",
     "lang": "zh-CN"
   },
   "gov/ah": {
@@ -152622,182 +152427,6 @@ export default {
     "url": "hfut.edu.cn",
     "lang": "zh-CN"
   },
-  "hk01": {
-    "routes": {
-      "/channel/:id?": {
-        "path": "/channel/:id?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/channel/391",
-        "parameters": {
-          "id": "子栏目 id, 可在 URL 中找到"
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/channel/:id",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "子栏目",
-        "maintainers": [
-          "hoilc",
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "location": "channel.ts",
-        "module": () => import('@/routes/hk01/channel.ts')
-      },
-      "/hot": {
-        "path": "/hot",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/hot",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/hot",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "热门",
-        "maintainers": [
-          "hoilc",
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "url": "hk01.com/hot",
-        "location": "hot.ts",
-        "module": () => import('@/routes/hk01/hot.ts')
-      },
-      "/issue/:id?": {
-        "path": "/issue/:id?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/issue/649",
-        "parameters": {
-          "id": "专题 id, 可在 URL 中找到"
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/issue/:id",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "专题",
-        "maintainers": [
-          "hoilc",
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "location": "issue.ts",
-        "module": () => import('@/routes/hk01/issue.ts')
-      },
-      "/latest": {
-        "path": "/latest",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/latest",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/latest",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "即時",
-        "maintainers": [
-          "5upernova-heng"
-        ],
-        "url": "hk01.com/latest",
-        "location": "latest.ts",
-        "module": () => import('@/routes/hk01/latest.ts')
-      },
-      "/tag/:id?": {
-        "path": "/tag/:id?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/tag/2787",
-        "parameters": {
-          "id": "标签 id, 可在 URL 中找到"
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/tag/:id",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "标签",
-        "maintainers": [
-          "hoilc",
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "location": "tag.ts",
-        "module": () => import('@/routes/hk01/tag.ts')
-      },
-      "/zone/:id?": {
-        "path": "/zone/:id?",
-        "categories": [
-          "new-media"
-        ],
-        "example": "/hk01/zone/11",
-        "parameters": {
-          "id": "栏目 id, 可在 URL 中找到"
-        },
-        "radar": [
-          {
-            "source": [
-              "hk01.com/zone/:id",
-              "hk01.com/"
-            ]
-          }
-        ],
-        "name": "栏目",
-        "maintainers": [
-          "hoilc",
-          "Fatpandac",
-          "nczitzk"
-        ],
-        "location": "zone.ts",
-        "module": () => import('@/routes/hk01/zone.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "香港 01",
-    "url": "hk01.com",
-    "lang": "zh-HK"
-  },
   "homes": {
     "routes": {
       "/chintai/:pref/:city/:page?": {
@@ -155539,99 +155168,6 @@ export default {
     "name": "JAVLibrary",
     "url": "javlibrary.com",
     "lang": "en"
-  },
-  "javtrailers": {
-    "routes": {
-      "/casts/:cast": {
-        "path": "/casts/:cast",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/javtrailers/casts/hibiki-otsuki",
-        "parameters": {
-          "cast": "Cast name, can be found in the URL of the cast page"
-        },
-        "radar": [
-          {
-            "source": [
-              "javtrailers.com/casts/:cast"
-            ],
-            "target": "/casts/:cast"
-          }
-        ],
-        "name": "Casts",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "url": "javtrailers.com/casts",
-        "features": {
-          "nsfw": true,
-          "requirePuppeteer": false
-        },
-        "location": "casts.ts",
-        "module": () => import('@/routes/javtrailers/casts.ts')
-      },
-      "/categories/:category": {
-        "path": "/categories/:category",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/javtrailers/categories/hi-def",
-        "parameters": {
-          "category": "Category name, can be found in the URL of the category page"
-        },
-        "radar": [
-          {
-            "source": [
-              "javtrailers.com/categories/:category"
-            ]
-          }
-        ],
-        "name": "Categories",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "url": "javtrailers.com/categories",
-        "features": {
-          "nsfw": true,
-          "requirePuppeteer": false
-        },
-        "location": "categories.ts",
-        "module": () => import('@/routes/javtrailers/categories.ts')
-      },
-      "/studios/:studio": {
-        "path": "/studios/:studio",
-        "categories": [
-          "multimedia"
-        ],
-        "example": "/javtrailers/studios/s1-no-1-style",
-        "parameters": {
-          "studio": "Studio name, can be found in the URL of the studio page"
-        },
-        "radar": [
-          {
-            "source": [
-              "javtrailers.com/studios/:studio"
-            ],
-            "target": "/studios/:studio"
-          }
-        ],
-        "name": "Studios",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "features": {
-          "nsfw": true,
-          "requirePuppeteer": false
-        },
-        "location": "studios.ts",
-        "module": () => import('@/routes/javtrailers/studios.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "JavTrailers",
-    "url": "javtrailers.com",
-    "lang": "ja"
   },
   "jewishmuseum": {
     "routes": {
@@ -161949,189 +161485,6 @@ export default {
     "apiRoutes": {},
     "name": "四川大学",
     "url": "www.scu.edu.cn",
-    "lang": "zh-CN"
-  },
-  "showstart": {
-    "routes": {
-      "/artist/:id": {
-        "path": "/artist/:id",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/showstart/artist/301783",
-        "parameters": {
-          "id": "音乐人 ID"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.showstart.com/artist/:id"
-            ]
-          }
-        ],
-        "name": "按音乐人 - 演出更新",
-        "maintainers": [
-          "lchtao26"
-        ],
-        "description": "::: tip\n音乐人 ID 查询: `/showstart/search/artist/:keyword`，如: [https://rsshub.app/showstart/search/artist/ 周杰伦](https://rsshub.app/showstart/search/artist/周杰伦)\n:::",
-        "location": "artist.ts",
-        "module": () => import('@/routes/showstart/artist.ts')
-      },
-      "/brand/:id": {
-        "path": "/brand/:id",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/showstart/brand/34707",
-        "parameters": {
-          "id": "厂牌 ID"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.showstart.com/host/:id"
-            ]
-          }
-        ],
-        "name": "按厂牌 - 演出更新",
-        "maintainers": [
-          "lchtao26"
-        ],
-        "description": "::: tip\n厂牌 ID 查询: `/showstart/search/brand/:keyword`，如: [https://rsshub.app/showstart/search/brand/ 声场](https://rsshub.app/showstart/search/brand/声场)\n:::",
-        "location": "brand.ts",
-        "module": () => import('@/routes/showstart/brand.ts')
-      },
-      "/event/:cityCode/:showStyle?": {
-        "path": "/event/:cityCode/:showStyle?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/showstart/event/571/3",
-        "parameters": {
-          "cityCode": "演出城市 (编号)",
-          "showStyle": "演出风格 (编号)"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "按城市 - 演出更新",
-        "maintainers": [
-          "lchtao26"
-        ],
-        "description": "::: tip\n\n- 演出城市 `cityCode` 查询: `/showstart/search/city/:keyword`, 如: [https://rsshub.app/showstart/search/city/ 杭州](https://rsshub.app/showstart/search/city/杭州)\n\n- 演出风格 `showStyle` 查询: `/showstart/search/style/:keyword`，如: [https://rsshub.app/showstart/search/style/ 摇滚](https://rsshub.app/showstart/search/style/摇滚)\n\n:::",
-        "location": "event.ts",
-        "module": () => import('@/routes/showstart/event.ts')
-      },
-      "/search/:type/:keyword?": {
-        "path": "/search/:type/:keyword?",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/showstart/search/live",
-        "parameters": {
-          "keyword": "搜索关键词",
-          "type": {
-            "description": "类别",
-            "options": [
-              {
-                "value": "event",
-                "label": "演出"
-              },
-              {
-                "value": "artist",
-                "label": "音乐人"
-              },
-              {
-                "value": "site",
-                "label": "场地"
-              },
-              {
-                "value": "brand",
-                "label": "厂牌"
-              },
-              {
-                "value": "city",
-                "label": "城市"
-              },
-              {
-                "value": "style",
-                "label": "风格"
-              }
-            ]
-          }
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "演出搜索",
-        "maintainers": [
-          "lchtao26"
-        ],
-        "location": "search.ts",
-        "module": () => import('@/routes/showstart/search.ts')
-      },
-      "/site/:siteId": {
-        "path": "/site/:siteId",
-        "categories": [
-          "shopping"
-        ],
-        "example": "/showstart/site/3583",
-        "parameters": {
-          "siteId": "演出场地 (编号)"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.showstart.com/venue/:siteId"
-            ]
-          }
-        ],
-        "name": "按场地 - 演出更新",
-        "maintainers": [
-          "lchtao26"
-        ],
-        "description": "::: tip\n\n- 演出场地 ID 查询: `/showstart/search/site/:keyword`, 如: [https://rsshub.app/showstart/search/site/ 酒球会](https://rsshub.app/showstart/search/site/酒球会)\n\n:::",
-        "location": "site.ts",
-        "module": () => import('@/routes/showstart/site.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "秀动网",
-    "url": "www.showstart.com",
     "lang": "zh-CN"
   },
   "sina": {
@@ -170289,6 +169642,75 @@ export default {
     "name": "pixiv",
     "url": "www.pixiv.net",
     "lang": "ja"
+  },
+  "producthunt": {
+    "routes": {
+      "/feed": {
+        "path": "/feed",
+        "categories": [
+          "other"
+        ],
+        "example": "/producthunt/feed",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "Official Feed",
+        "maintainers": [
+          "miaoyafeng",
+          "Fatpandac"
+        ],
+        "url": "www.producthunt.com/feed/",
+        "location": "feed.ts",
+        "module": () => import('@/routes/producthunt/feed.ts')
+      },
+      "/today": {
+        "path": "/today",
+        "categories": [
+          "other"
+        ],
+        "example": "/producthunt/today",
+        "features": {
+          "requireConfig": [
+            {
+              "name": "PRODUCTHUNT_ACCESS_TOKEN",
+              "description": "Optional API access token for the featured daily list when the website is unavailable. See [Product Hunt API documentation](https://api.producthunt.com/v2/docs).",
+              "optional": true
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "description": "Top products from the publisher’s Today list. The general Product Hunt feed is also available at `/producthunt/feed`.",
+        "radar": [
+          {
+            "source": [
+              "www.producthunt.com/"
+            ]
+          }
+        ],
+        "name": "Top Products Launching Today",
+        "maintainers": [
+          "miaoyafeng",
+          "Fatpandac"
+        ],
+        "url": "www.producthunt.com/",
+        "location": "today.tsx",
+        "module": () => import('@/routes/producthunt/today.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Product Hunt",
+    "url": "www.producthunt.com",
+    "description": "> 官方 Feed 地址为: <https://www.producthunt.com/feed>",
+    "lang": "en"
   },
   "psyche": {
     "routes": {
