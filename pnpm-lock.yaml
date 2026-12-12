@@ -3782,6 +3782,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -5297,12 +5298,12 @@ packages:
     resolution: {integrity: sha512-+Owyggi9IxT1ePKGafcI87ubSmxol6smwJ+RAHDQlx9+9cPwFWDiKFFCPuWhr9ignlGpZ9vDQLw67N4dcTVFEA==}
     engines: {node: '>=20'}
 
-  qs@6.14.3:
-    resolution: {integrity: sha512-rQNAwFzg3KZjjfANpCQOAoZwHQvcpWuabal4khEuSStXNnVh6iLM+yscBqdSZuj+dRNl99Cgq5OuVyDBJZWq6Q==}
+  qs@6.14.4:
+    resolution: {integrity: sha512-6evF4NIhjTcihAw9SIp2R4bJ1sf6laNgeJyfBVhwOy+cuX6xIGSWsPtDO+1sZGEPQOIiFp0rv3IUF0CM99IFjw==}
     engines: {node: '>=0.6'}
 
-  qs@6.17.1:
-    resolution: {integrity: sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==}
+  qs@6.17.2:
+    resolution: {integrity: sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==}
     engines: {node: '>=0.6'}
 
   quansync@1.0.0:
@@ -9244,7 +9245,7 @@ snapshots:
       gaxios: 8.3.1(supports-color@10.2.2)
       google-auth-library: 11.3.1(supports-color@10.2.2)
       google-logging-utils: 2.1.0
-      qs: 6.17.1
+      qs: 6.17.2
       url-template: 2.0.8
     transitivePeerDependencies:
       - supports-color
@@ -10552,7 +10553,7 @@ snapshots:
       json-stringify-safe: 5.0.1
       mime-types: 2.1.35
       oauth-sign: 0.9.0
-      qs: 6.14.3
+      qs: 6.14.4
       safe-buffer: '@nolyfill/safe-buffer@1.0.44'
       socks-proxy-agent: 8.0.5(supports-color@10.2.2)
       stream-length: 1.0.2
@@ -10594,11 +10595,11 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  qs@6.14.3:
+  qs@6.14.4:
     dependencies:
       side-channel: '@nolyfill/side-channel@1.0.44'
 
-  qs@6.17.1:
+  qs@6.17.2:
     dependencies:
       es-define-property: 1.0.1
       side-channel: '@nolyfill/side-channel@1.0.44'
